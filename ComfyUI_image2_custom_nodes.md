@@ -43,6 +43,7 @@
 
 - [RES4LYF](https://github.com/ClownsharkBatwing/RES4LYF)
 - [ComfyUI-CyberKrea-Sampler](https://github.com/cyberdeliaAI/ComfyUI-CyberKrea-Sampler)
+- [Comfyui-h3-sampler](https://github.com/igorls/comfyui-h3-sampler)
 
 ### Automation
 

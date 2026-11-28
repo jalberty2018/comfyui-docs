@@ -11,10 +11,11 @@
 ## 28112026
 
 - Updated ComfyUI to version 0.46.0.
+- [Comfyui-h3-sampler](https://github.com/igorls/comfyui-h3-sampler)
 
 ## 18112026
 
-- Updated ComfyUI to version 0.45.0.
+- Updated ComfyUI to version 0.45.0.0
 - [Minimax-H3-Image template on runpod](https://console.runpod.io/hub/template/8nl523gts5?ref=se4tkc5o)
 - Added custom node for loading images with Minimax-H3-Image
 - Updated llama-cpp custom node.
