@@ -9,6 +9,10 @@
 - Tested on L40S, RTX 6000 Ada, RTX PRO 6000, PRO 6000 MiG 48Gb, RTX 5090, (RTX 4090).
 - Minimax-H3-Image and P-H3-Image are found in de "image inference".
 
+## 01122026
+
+ Updated ComfyUI to version 0.47.0.
+
 ## 19112026
 
 - Updated ComfyUI to version 0.46.0.

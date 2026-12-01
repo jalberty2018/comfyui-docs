@@ -1,8 +1,8 @@
 {
   "id": "6e5d96b7-1687-4e3d-8559-6c3e5468c193",
   "revision": 0,
-  "last_node_id": 85,
-  "last_link_id": 170,
+  "last_node_id": 86,
+  "last_link_id": 175,
   "nodes": [
     {
       "id": 9,
@@ -16,7 +16,7 @@
         602.5514060093998
       ],
       "flags": {},
-      "order": 26,
+      "order": 25,
       "mode": 0,
       "inputs": [
         {
@@ -277,12 +277,6 @@
           "link": null
         },
         {
-          "name": "images.image_3",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 120
-        },
-        {
           "name": "images.image_4",
           "shape": 7,
           "type": "IMAGE",
@@ -329,6 +323,12 @@
           "shape": 7,
           "type": "IMAGE",
           "link": 119
+        },
+        {
+          "name": "images.image_3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 120
         }
       ],
       "outputs": [
@@ -336,15 +336,14 @@
           "name": "positive",
           "type": "CONDITIONING",
           "links": [
-            52,
-            55
+            172
           ]
         },
         {
           "name": "LATENT",
           "type": "LATENT",
           "links": [
-            57
+            174
           ]
         }
       ],
@@ -363,42 +362,6 @@
       },
       "color": "#232",
       "bgcolor": "#353"
-    },
-    {
-      "id": 33,
-      "type": "ConditioningZeroOut",
-      "pos": [
-        774.3305532725445,
-        -134.8255273944228
-      ],
-      "size": [
-        300,
-        50
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 23,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "conditioning",
-          "type": "CONDITIONING",
-          "link": 52
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            56
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ConditioningZeroOut"
-      }
     },
     {
       "id": 37,
@@ -436,77 +399,6 @@
       },
       "widgets_values": [],
       "widgets_values_named": {},
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 38,
-      "type": "KSampler",
-      "pos": [
-        1314.6817290814136,
-        82.37061488501901
-      ],
-      "size": [
-        276.80908132689274,
-        262
-      ],
-      "flags": {
-        "collapsed": false
-      },
-      "order": 24,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "model",
-          "type": "MODEL",
-          "link": 159
-        },
-        {
-          "name": "positive",
-          "type": "CONDITIONING",
-          "link": 55
-        },
-        {
-          "name": "negative",
-          "type": "CONDITIONING",
-          "link": 56
-        },
-        {
-          "name": "latent_image",
-          "type": "LATENT",
-          "link": 57
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            59
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "KSampler"
-      },
-      "widgets_values": [
-        945748934520912,
-        "randomize",
-        6,
-        1,
-        "euler",
-        "simple",
-        1
-      ],
-      "widgets_values_named": {
-        "seed": 945748934520912,
-        "control_after_generate": "randomize",
-        "steps": 6,
-        "cfg": 1,
-        "sampler_name": "euler",
-        "scheduler": "simple",
-        "denoise": 1
-      },
       "color": "#233",
       "bgcolor": "#355"
     },
@@ -579,13 +471,13 @@
         60
       ],
       "flags": {},
-      "order": 25,
+      "order": 24,
       "mode": 0,
       "inputs": [
         {
           "name": "samples",
           "type": "LATENT",
-          "link": 59
+          "link": 175
         },
         {
           "name": "vae",
@@ -638,10 +530,10 @@
         "Node name for S&R": "PrimitiveStringMultiline"
       },
       "widgets_values": [
-        "Young girl referenced inage 3 sitting playing with her dolls referenced in image 1-2, happy scene, photrealistic, detailed."
+        "Young girl referenced picture 3 sitting playing with her dolls referenced in picture 1-2, happy scene, photrealistic, detailed."
       ],
       "widgets_values_named": {
-        "value": "Young girl referenced inage 3 sitting playing with her dolls referenced in image 1-2, happy scene, photrealistic, detailed."
+        "value": "Young girl referenced picture 3 sitting playing with her dolls referenced in picture 1-2, happy scene, photrealistic, detailed."
       },
       "color": "#232",
       "bgcolor": "#353"
@@ -675,10 +567,10 @@
         "Node name for S&R": "PrimitiveBoolean"
       },
       "widgets_values": [
-        true
+        false
       ],
       "widgets_values_named": {
-        "value": true
+        "value": false
       },
       "color": "#323",
       "bgcolor": "#535"
@@ -826,14 +718,14 @@
       "widgets_values": [
         false,
         "4:3 (Standard)",
-        12,
+        16,
         32,
         null
       ],
       "widgets_values_named": {
         "use_original_image_resolution": false,
         "aspect_ratio": "4:3 (Standard)",
-        "megapixels": 12,
+        "megapixels": 16,
         "multiple": 32,
         "resolution_info": null
       },
@@ -949,7 +841,7 @@
       ],
       "size": [
         800,
-        537
+        551
       ],
       "flags": {},
       "order": 6,
@@ -1033,18 +925,6 @@
           "link": 139
         },
         {
-          "name": "reference_images.reference_image_7",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 147
-        },
-        {
-          "name": "reference_images.reference_image_8",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 148
-        },
-        {
           "name": "reference_images.reference_image_9",
           "shape": 7,
           "type": "IMAGE",
@@ -1085,6 +965,18 @@
           "shape": 7,
           "type": "IMAGE",
           "link": 146
+        },
+        {
+          "name": "reference_images.reference_image_7",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 147
+        },
+        {
+          "name": "reference_images.reference_image_8",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 148
         }
       ],
       "outputs": [
@@ -1117,11 +1009,11 @@
       "widgets_values": [
         "Describe the image or the desired edit.",
         "minimax-h3-image-pe",
-        "Qwen3-VL-8B-Instruct-Heretic/Qwen3-VL-8B-Instruct-heretic-Q6_K.gguf",
-        "Qwen3-VL-8B-Instruct-Heretic/mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf",
+        "Qwen3.8/Qwen3.8-27B-heretic-RCO-IQ3_S.gguf",
+        "Qwen3.8/mmproj-Qwen3.8-27B-heretic-BF16.gguf",
         false,
         "medium",
-        770076159345928,
+        558906021020732,
         "randomize",
         8192,
         true,
@@ -1133,11 +1025,11 @@
       "widgets_values_named": {
         "prompt": "Describe the image or the desired edit.",
         "skill": "minimax-h3-image-pe",
-        "model": "Qwen3-VL-8B-Instruct-Heretic/Qwen3-VL-8B-Instruct-heretic-Q6_K.gguf",
-        "mmproj": "Qwen3-VL-8B-Instruct-Heretic/mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf",
+        "model": "Qwen3.8/Qwen3.8-27B-heretic-RCO-IQ3_S.gguf",
+        "mmproj": "Qwen3.8/mmproj-Qwen3.8-27B-heretic-BF16.gguf",
         "think_mode": false,
         "reasoning_effort": "medium",
-        "seed": 770076159345928,
+        "seed": 558906021020732,
         "control_after_generate": "randomize",
         "max_tokens": 8192,
         "force_unload_model": true,
@@ -1482,7 +1374,7 @@
           "name": "MODEL",
           "type": "MODEL",
           "links": [
-            159
+            171
           ]
         }
       ],
@@ -1593,17 +1485,77 @@
       },
       "color": "#323",
       "bgcolor": "#535"
+    },
+    {
+      "id": 86,
+      "type": "H3RealismKSampler",
+      "pos": [
+        1324.830261367909,
+        64.04257714393559
+      ],
+      "size": [
+        270,
+        290
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 171
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 172
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 174
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            175
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "H3RealismKSampler"
+      },
+      "widgets_values": [
+        1060304677921510,
+        "randomize",
+        "spectral 6 (fast, highest likeness)",
+        0.85,
+        0.25,
+        1,
+        0.07,
+        0.55,
+        "simple 6 (same layout as KSampler)"
+      ],
+      "widgets_values_named": {
+        "seed": 1060304677921510,
+        "control_after_generate": "randomize",
+        "mode": "spectral 6 (fast, highest likeness)",
+        "eta": 0.85,
+        "spectral_cutoff": 0.25,
+        "hf_scale": 1,
+        "detail": 0.07,
+        "texture_from": 0.55,
+        "schedule": "simple 6 (same layout as KSampler)"
+      },
+      "color": "#332922",
+      "bgcolor": "#593930"
     }
   ],
   "links": [
-    [
-      52,
-      32,
-      0,
-      33,
-      0,
-      "CONDITIONING"
-    ],
     [
       53,
       41,
@@ -1611,38 +1563,6 @@
       37,
       0,
       "*"
-    ],
-    [
-      55,
-      32,
-      0,
-      38,
-      1,
-      "CONDITIONING"
-    ],
-    [
-      56,
-      33,
-      0,
-      38,
-      2,
-      "CONDITIONING"
-    ],
-    [
-      57,
-      32,
-      1,
-      38,
-      3,
-      "LATENT"
-    ],
-    [
-      59,
-      38,
-      0,
-      42,
-      0,
-      "LATENT"
     ],
     [
       61,
@@ -1733,14 +1653,6 @@
       "MODEL"
     ],
     [
-      159,
-      81,
-      0,
-      38,
-      0,
-      "MODEL"
-    ],
-    [
       160,
       29,
       0,
@@ -1813,19 +1725,11 @@
       "INT"
     ],
     [
-      120,
-      71,
-      3,
-      32,
-      8,
-      "IMAGE"
-    ],
-    [
       121,
       71,
       4,
       32,
-      9,
+      8,
       "IMAGE"
     ],
     [
@@ -1833,7 +1737,7 @@
       71,
       5,
       32,
-      10,
+      9,
       "IMAGE"
     ],
     [
@@ -1841,7 +1745,7 @@
       71,
       6,
       32,
-      11,
+      10,
       "IMAGE"
     ],
     [
@@ -1849,7 +1753,7 @@
       71,
       7,
       32,
-      12,
+      11,
       "IMAGE"
     ],
     [
@@ -1857,7 +1761,7 @@
       71,
       8,
       32,
-      13,
+      12,
       "IMAGE"
     ],
     [
@@ -1865,13 +1769,21 @@
       71,
       9,
       32,
-      14,
+      13,
       "IMAGE"
     ],
     [
       119,
       71,
       2,
+      32,
+      15,
+      "IMAGE"
+    ],
+    [
+      120,
+      71,
+      3,
       32,
       16,
       "IMAGE"
@@ -1893,27 +1805,11 @@
       "STRING"
     ],
     [
-      147,
-      65,
-      6,
-      73,
-      2,
-      "IMAGE"
-    ],
-    [
-      148,
-      65,
-      7,
-      73,
-      3,
-      "IMAGE"
-    ],
-    [
       149,
       65,
       8,
       73,
-      4,
+      2,
       "IMAGE"
     ],
     [
@@ -1921,7 +1817,7 @@
       65,
       9,
       73,
-      5,
+      3,
       "IMAGE"
     ],
     [
@@ -1929,7 +1825,7 @@
       65,
       1,
       73,
-      6,
+      4,
       "IMAGE"
     ],
     [
@@ -1937,7 +1833,7 @@
       65,
       2,
       73,
-      7,
+      5,
       "IMAGE"
     ],
     [
@@ -1945,7 +1841,7 @@
       65,
       3,
       73,
-      8,
+      6,
       "IMAGE"
     ],
     [
@@ -1953,7 +1849,7 @@
       65,
       4,
       73,
-      9,
+      7,
       "IMAGE"
     ],
     [
@@ -1961,8 +1857,56 @@
       65,
       5,
       73,
+      8,
+      "IMAGE"
+    ],
+    [
+      147,
+      65,
+      6,
+      73,
+      9,
+      "IMAGE"
+    ],
+    [
+      148,
+      65,
+      7,
+      73,
       10,
       "IMAGE"
+    ],
+    [
+      171,
+      81,
+      0,
+      86,
+      0,
+      "MODEL"
+    ],
+    [
+      172,
+      32,
+      0,
+      86,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      174,
+      32,
+      1,
+      86,
+      2,
+      "LATENT"
+    ],
+    [
+      175,
+      86,
+      0,
+      42,
+      0,
+      "LATENT"
     ]
   ],
   "groups": [
@@ -2030,13 +1974,13 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.8382117380686193,
+      "scale": 0.6927369736104294,
       "offset": [
-        1204.8902255955848,
-        -1224.6298916650499
+        1326.9300476999688,
+        -676.2131711070627
       ]
     },
-    "frontendVersion": "1.58.5",
+    "frontendVersion": "1.59.15",
     "VHS_latentpreview": true,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,
@@ -2056,7 +2000,7 @@
   },
   "version": 0.4,
   "seed_widgets": {
-    "38": 0,
-    "73": 6
+    "73": 6,
+    "86": 0
   }
 }
