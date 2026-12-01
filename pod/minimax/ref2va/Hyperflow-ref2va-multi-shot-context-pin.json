@@ -471,14 +471,14 @@
         "Node name for S&R": "LoadImageCrop (obvpm)"
       },
       "widgets_values": [
-        "example.png",
+        "T0-20.png",
         "",
         0.8,
         "free",
         "image"
       ],
       "widgets_values_named": {
-        "image": "example.png",
+        "image": "T0-20.png",
         "crop": "",
         "max_megapixels": 0.8,
         "aspect": "free",
@@ -755,7 +755,7 @@
           "width": 768,
           "height": 1344,
           "frames_per_shot": 243,
-          "seed": 970884726120026,
+          "seed": 1007002659011203,
           "control_after_generate": "randomize",
           "steps": 8,
           "seed_per_shot": true,
@@ -801,7 +801,7 @@
         768,
         1344,
         243,
-        970884726120026,
+        1007002659011203,
         "randomize",
         8,
         true,
@@ -846,7 +846,7 @@
         "width": 768,
         "height": 1344,
         "frames_per_shot": 243,
-        "seed": 970884726120026,
+        "seed": 1007002659011203,
         "control_after_generate": "randomize",
         "steps": 8,
         "seed_per_shot": true,
@@ -959,12 +959,12 @@
         "Node name for S&R": "PrimitiveInt"
       },
       "widgets_values": [
-        1,
+        2,
         "fixed"
       ],
       "widgets_values_named": {
-        "value": 1,
-        "fixed": "fixed"
+        "value": 2,
+        "control_after_generate": "fixed"
       },
       "color": "#432",
       "bgcolor": "#653"
@@ -978,7 +978,7 @@
       ],
       "size": [
         374.103125,
-        314
+        362
       ],
       "flags": {},
       "order": 32,
@@ -1036,7 +1036,9 @@
         "sRGB",
         false,
         50,
-        false
+        false,
+        "",
+        ""
       ],
       "widgets_values_named": {
         "fps": 30,
@@ -1048,7 +1050,9 @@
         "color_space": "sRGB",
         "preview": false,
         "preview_percent": 50,
-        "disable_metadata": false
+        "disable_metadata": false,
+        "mastering_display": "",
+        "content_light": ""
       },
       "color": "#323",
       "bgcolor": "#535"
@@ -1133,12 +1137,12 @@
         ]
       },
       "widgets_values": [
-        "qwen3vl_32b_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+        "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
         "minimax",
         "default"
       ],
       "widgets_values_named": {
-        "clip_name": "qwen3vl_32b_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+        "clip_name": "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
         "type": "minimax",
         "device": "default"
       },
@@ -1870,10 +1874,10 @@
         "Node name for S&R": "PrimitiveFloat"
       },
       "widgets_values": [
-        1
+        1.2
       ],
       "widgets_values_named": {
-        "value": 1
+        "value": 1.2
       },
       "color": "#233",
       "bgcolor": "#355"
@@ -1918,13 +1922,15 @@
         "video/ComfyUI",
         "auto",
         "auto",
+        false,
         false
       ],
       "widgets_values_named": {
         "filename_prefix": "video/ComfyUI",
         "format": "auto",
         "codec": "auto",
-        "hide_preview": false
+        "hide_preview": false,
+        "auto_download": false
       },
       "color": "#222",
       "bgcolor": "#000"
@@ -2084,22 +2090,6 @@
       "MODEL"
     ],
     [
-      389,
-      227,
-      0,
-      226,
-      0,
-      "IMAGE"
-    ],
-    [
-      390,
-      183,
-      0,
-      227,
-      0,
-      "IMAGE"
-    ],
-    [
       391,
       226,
       0,
@@ -2108,44 +2098,12 @@
       "IMAGE"
     ],
     [
-      392,
-      215,
+      394,
+      216,
       0,
-      226,
-      1,
-      "INT"
-    ],
-    [
-      393,
-      228,
+      230,
       0,
-      227,
-      1,
-      "FLOAT"
-    ],
-    [
-      248,
-      134,
-      0,
-      133,
-      0,
-      "FLOAT"
-    ],
-    [
-      374,
-      215,
-      0,
-      214,
-      0,
-      "INT"
-    ],
-    [
-      385,
-      225,
-      0,
-      224,
-      0,
-      "MODEL"
+      "VIDEO"
     ],
     [
       351,
@@ -2180,12 +2138,60 @@
       "INT"
     ],
     [
-      394,
-      216,
+      248,
+      134,
       0,
-      230,
+      133,
       0,
-      "VIDEO"
+      "FLOAT"
+    ],
+    [
+      374,
+      215,
+      0,
+      214,
+      0,
+      "INT"
+    ],
+    [
+      385,
+      225,
+      0,
+      224,
+      0,
+      "MODEL"
+    ],
+    [
+      389,
+      227,
+      0,
+      226,
+      0,
+      "IMAGE"
+    ],
+    [
+      392,
+      215,
+      0,
+      226,
+      1,
+      "INT"
+    ],
+    [
+      390,
+      183,
+      0,
+      227,
+      0,
+      "IMAGE"
+    ],
+    [
+      393,
+      228,
+      0,
+      227,
+      1,
+      "FLOAT"
     ]
   ],
   "groups": [
@@ -2240,16 +2246,16 @@
   ],
   "config": {},
   "extra": {
-    "frontendVersion": "1.55.18",
+    "frontendVersion": "1.59.15",
     "VHS_latentpreview": true,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.6299025591980261,
+      "scale": 0.5726386901800237,
       "offset": [
-        1021.0398743554223,
-        -4273.300431848822
+        2336.621683515261,
+        -4744.263809467221
       ]
     }
   },
