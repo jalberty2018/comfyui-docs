@@ -9,9 +9,14 @@
 - Tested on L40S, RTX 6000 Ada, RTX PRO 6000, PRO 6000 MiG 48Gb, RTX 5090, (RTX 4090).
 - Minimax-H3-Image and P-H3-Image are found in de "image inference".
 
+## 09122026
+
+- Updated ComfyUI to version 0.48.0.
+- Added file based ram key encryption for Uploaded and generated media.
+
 ## 01122026
 
- Updated ComfyUI to version 0.47.0.
+- Updated ComfyUI to version 0.47.0.
 
 ## 19112026
 
@@ -20,8 +25,8 @@
 ## 14112026
 
 - Updated ComfyUI to version 0.45.0.
-- Updated custom node and workflows for llama-cpp
-- [Viggle-Remake](https://github.com/jalberty2018/ComfyUI-Viggle-Remake)
+- Updated custom node and workflows for llama-cpp.
+- [Viggle-Remake](https://github.com/jalberty2018/ComfyUI-Viggle-Remake).
 
 ## 04112026
 
