@@ -8,6 +8,11 @@
 - Pinned custom nodes are not updated automatically, because changing those pins can introduce compatibility issues.
 - Tested on a wide range of GPU's including RTX 3090,4090,5090, L40S, L4 , PRO 6000 MiG 24/48 Gb.
 
+## 11122026
+
+- Updated ComfyUI to version 0.48.0.
+- Added file based ram key encryption for Uploaded and generated media.
+
 ## 05122026
 
 - Updated ComfyUI to version 0.47.0.
