@@ -7,6 +7,10 @@
 - The date reflects when the related custom nodes were cloned from their upstream repositories.
 - Pinned custom nodes are not updated automatically, because changing those pins can introduce compatibility issues.
 
+## 15122026
+
+- ComfyUI 0.49.1.
+
 ## 12112026
 
 - ComfyUI 0.45.0.
