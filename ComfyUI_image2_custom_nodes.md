@@ -93,6 +93,7 @@
 - [krea2-anypaint](https://github.com/alexw5702-afk/krea2-anypaint)
 - [Krea-Moodboard](https://github.com/Andro-Meta/ComfyUI-Krea-Moodboards)
 - [Krea2-NAG](https://github.com/iljung1106/ComfyUI-Krea2-NAG)
+- [krea2-efficient-edit](https://github.com/BenDLH/comfyui-krea2-efficient-edit)
 
 #### Flux
 
