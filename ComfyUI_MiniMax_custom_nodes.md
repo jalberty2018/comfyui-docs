@@ -16,6 +16,7 @@
 - [Director](https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director)
 - [MiniMax H3 Audio T8](https://github.com/T8mars/comfyui-minimax-h3-audio-T8)
 - [comfyui-obvpm-timeline](https://github.com/chanon/comfyui-obvpm-timeline)
+- [ComfyUI-MiniMaxH3-PrefixStream](https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream)
 
 ### Utilities / Workflow helpers
 
