@@ -15,7 +15,6 @@
 
 - [Director](https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director)
 - [MiniMax H3 Audio T8](https://github.com/T8mars/comfyui-minimax-h3-audio-T8)
-- [comfyui-obvpm-timeline](https://github.com/chanon/comfyui-obvpm-timeline)
 - [ComfyUI-MiniMaxH3-PrefixStream](https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream)
 
 ### Utilities / Workflow helpers
@@ -69,7 +68,6 @@
 
 ### Long video / Video remake
 
-- [ComfyUI-H3-multishot](https://github.com/jlucasmcrell/ComfyUI-H3-Multishot)
 - [ComfyUI-H3-Motion-Context](https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context)
 - [Viggle-Remake](https://github.com/jalberty2018/ComfyUI-Viggle-Remake)
 
