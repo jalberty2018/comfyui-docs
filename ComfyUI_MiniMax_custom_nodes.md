@@ -28,6 +28,7 @@
 - [comfyui-model-linker](https://github.com/kianxyzw/comfyui-model-linker)
 - [LoRA Manager](https://github.com/willmiao/ComfyUI-Lora-Manager)
 - [ComfyUI-H3-PowerLoraStack](https://github.com/cicalooo/ComfyUI-H3-PowerLoraStack)
+- [ComfyUI-H3-CrispVAE](https://github.com/dheeai/ComfyUI-H3-CrispVAE)
 
 ### Video / Upscale / VFI / HDR
 

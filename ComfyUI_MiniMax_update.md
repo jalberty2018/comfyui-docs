@@ -13,6 +13,7 @@
 
 - Updated ComfyUI to version 0.50.0.
 - [ComfyUI-MiniMaxH3-PrefixStream](https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream)
+- [ComfyUI-H3-CrispVAE](https://github.com/dheeai/ComfyUI-H3-CrispVAE)
 - Removed multi-shot due to compatibility problems with PrefixStream.
 
 ## 15122026
