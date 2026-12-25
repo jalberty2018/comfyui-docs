@@ -4,12 +4,11 @@
 
 ### Interface
 
-- [rgthree](https://github.com/rgthree/rgthree-comfy)
+- [rgthree-comfy](https://github.com/jalberty2018/rgthree-comfy)
 - [Login](https://github.com/liusida/ComfyUI-Login)
 - [KJNodes](https://github.com/kijai/ComfyUI-KJNodes)
 - [Easy-Use](https://github.com/yolain/ComfyUI-Easy-Use)
-- [comfyui-obvpm](https://github.com/chanon/comfyui-obvpm)
-- [ComfyUI-ImageRefPack](https://github.com/jalberty2018/ComfyUI-ImageRefPack.git)
+- [ComfyUI-ImageRefPack](https://github.com/jalberty2018/ComfyUI-ImageRefPack)
 
 ### Timeline/AIO
 
@@ -23,7 +22,6 @@
 - [ComfyMath](https://github.com/evanspearman/ComfyMath)
 - [ComfyUI Essentials](https://github.com/cubiq/ComfyUI_essentials)
 - [Scale Image to Total Pixels Advanced](https://github.com/BigStationW/ComfyUi-Scale-Image-to-Total-Pixels-Advanced)
-- [ComfyUI-MiniMaxH3-Preview](https://github.com/Brioch/ComfyUI-MiniMaxH3-Preview)
 
 ### Loaders/linkers
 
@@ -33,9 +31,9 @@
 
 ### Video / Upscale / VFI / HDR
 
-- [Video Helper Suite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite)
+- [Video Helper Suite](https://github.com/jalberty2018/ComfyUI-VideoHelperSuite)
 - [Frame Interpolation](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation)
-- [Comfyui_Minimax_h3_latent_Upscaler](https://github.com/LBH-123-AI/Comfyui_Minimax_h3_latent_Upscaler)
+- [Comfyui_Minimax_h3_latent_Upscaler](https://github.com/jalberty2018/Comfyui_Minimax_h3_latent_Upscaler)
 - [ComfyUI_Nvidia_VFX_Nodes](https://github.com/Comfy-Org/ComfyUI_Nvidia_VFX_Nodes)
 - [ComfyUI-CreateVideo-FFmpeg](https://github.com/jalberty2018/ComfyUI-CreateVideo-FFmpeg)
 
@@ -45,14 +43,14 @@
 
 ### Prompt builders and Ref loaders
 
-- [ComfyUI-Fantastic-MiniMaxH3-PromptBuilder](https://github.com/Adudeguyman/ComfyUI-Fantastic-MiniMaxH3-PromptBuilder)
+- [ComfyUI-Fantastic-MiniMaxH3-PromptBuilder](https://github.com/jalberty2018/ComfyUI-Fantastic-MiniMaxH3-PromptBuilder)
 - [ComfyUI-MiniMaxH3Mod](https://github.com/Luisacaotica/ComfyUI-MiniMaxH3Mod)
-- [ComfyUI-Omnichar](https://github.com/omnichar/ComfyUI-Omnichar)
+- [ComfyUI-Omnichar](https://github.com/jalberty2018/ComfyUI-Omnichar)
 
 ### Prompt VLM generators
 
 - [ComfyUI-H3-Qwen3VL-TextGen](https://github.com/ethanfel/ComfyUI-H3-Qwen3VL-TextGen.git)
-- [ComfyUI_Qwen_H3_Prompt](https://github.com/chflame163/ComfyUI_Qwen_H3_Prompt)
+- [ComfyUI_Qwen_H3_Prompt](https://github.com/jalberty2018/ComfyUI_Qwen_H3_Prompt.git)
 
 ### Accelerators
 
