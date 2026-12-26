@@ -14,7 +14,7 @@
 | Triton    | `3.7.1`              |
 | onnxruntime-gpu | `1.22.*`     |
 | ComfyUI | `0.50.0` |
-| Native llama.cpp | `b11115` |
+| Native llama.cpp | `b12464` |
 | CodeServer | `latest`          |
 
 ## Wheels
