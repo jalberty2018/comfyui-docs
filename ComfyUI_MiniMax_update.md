@@ -9,12 +9,13 @@
 - Tested on L40S, RTX 6000 Ada, RTX PRO 6000, PRO 6000 MiG 48Gb, RTX 5090, (RTX 4090).
 - Minimax-H3-Image and P-H3-Image are found in de "image inference".
 
-## 25122026
+## 26122026
 
 - Updated ComfyUI to version 0.50.0.
-- [ComfyUI-MiniMaxH3-PrefixStream](https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream)
-- [ComfyUI-H3-CrispVAE](https://github.com/dheeai/ComfyUI-H3-CrispVAE)
+- [ComfyUI-MiniMaxH3-PrefixStream](https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream).
+- [ComfyUI-H3-CrispVAE](https://github.com/dheeai/ComfyUI-H3-CrispVAE).
 - Removed multi-shot due to compatibility problems with PrefixStream.
+- Added workflows for PrefixStream.
 
 ## 15122026
 
