@@ -51,7 +51,6 @@ Start with the generation task, then choose a standard, Turbo, LightX2V, PDD Acc
 | Animate an image or use first/last frames with a prompt | [Standard FL2V] `fl2v-pod.json`, [Turbo FL2V] `turbo-fl2v-pod.json`, [LightX2V FL2V] `lightx2v-fl2v-pod.json`, [Hyperflow FL2V] `Hyperflow-fl2v-pod.json` | [Image-to-video](#image-to-video-i2v) |
 | Guide generation with reference images, video or audio | [Standard R2V] `r2v-pod.json`, [LightX2V R2V] `lightx2v-r2v-pod.json`, [Hyperflow R2V] `Hyperflow-r2v-pod.json` | [Reference-to-video](#reference-to-video-ref2va) |
 | Continue a reference-guided scene across several shots | [LightX2V multi-shot] `lightx2v-r2v-multi-shot.json` | [Multi-shot](#multi-shot-reference-to-video) |
-| Generate connected shots with context pinning | [LightX2V context pin] `lightx2v-r2v-multi-shot-context-pin.json`, [Hyperflow context pin] `Hyperflow-r2v-multi-shot-context-pin.json` | [Multi-shot](#multi-shot-reference-to-video) |
 | Manage generation stages in one graph | [Director] `director-pod.json` | [Director](#director-all-in-one) |
 
 ### Prompt generation and assisted workflows
@@ -96,12 +95,12 @@ Choose Qwen-VL for local prompt generation and enhancement. The integrated varia
   </video>
 </div>
 
-<a id="multi-shot-continuation"></a>
-**Multi-shot continuation**
+<a id="prefixstream-continuation"></a>
+**PrefixStream continuation**
 
 <div style="text-align: center;">
   <video controls preload="metadata" style="width: 100%; max-width: 720px; height: auto;">
-    <source src="../assets/video/Video_minimax_multi-shot.mp4" type="video/mp4">
+    <source src="../assets/video/Video_2-girls_love.mp4" type="video/mp4">
   </video>
 </div>
 

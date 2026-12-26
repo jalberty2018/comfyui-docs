@@ -16,6 +16,7 @@
 - [ComfyUI-H3-CrispVAE](https://github.com/dheeai/ComfyUI-H3-CrispVAE).
 - Removed multi-shot due to compatibility problems with PrefixStream.
 - Added workflows for PrefixStream.
+- Updated llama-cpp to 1.0.0-dev
 
 ## 15122026
 
