@@ -39,21 +39,7 @@ The approach is aligned with the open-model discussion in Eric Hartford's [Uncen
 
 Once the pod is running, use the workflow examples below to choose what you want to create. Follow the [MiniMax tutorial](ComfyUI_tutorial.md) for the steps from opening ComfyUI to running your first workflow.
 
-## Choose a workflow
-
-Start with the generation task, then choose a standard, Turbo, LightX2V, PDD Acc or Hyperflow variant. The JSON filenames below identify the workflows in `pod/minimax`; the guide links lead to the examples further down this page. Availability on your pod depends on the selected template and provisioned models.
-
-### Video generation
-
-| Goal and input | Workflow JSON | Guide |
-| --- | --- | --- |
-| Generate video from a text prompt | [Standard T2V] `t2v-pod.json`, [Turbo T2V] `turbo-t2v-pod.json`, [LightX2V T2V] `lightx2v-t2v-pod.json`, [Hyperflow T2V] `Hyperflow-t2v-pod.json` | [Text-to-video](#text-to-video-t2v) |
-| Animate an image or use first/last frames with a prompt | [Standard FL2V] `fl2v-pod.json`, [Turbo FL2V] `turbo-fl2v-pod.json`, [LightX2V FL2V] `lightx2v-fl2v-pod.json`, [Hyperflow FL2V] `Hyperflow-fl2v-pod.json` | [Image-to-video](#image-to-video-i2v) |
-| Guide generation with reference images, video or audio | [Standard R2V] `r2v-pod.json`, [LightX2V R2V] `lightx2v-r2v-pod.json`, [Hyperflow R2V] `Hyperflow-r2v-pod.json` | [Reference-to-video](#reference-to-video-ref2va) |
-| Continue a reference-guided scene across several shots | [LightX2V multi-shot] `lightx2v-r2v-multi-shot.json` | [Multi-shot](#multi-shot-reference-to-video) |
-| Manage generation stages in one graph | [Director] `director-pod.json` | [Director](#director-all-in-one) |
-
-### Prompt generation and assisted workflows
+## Prompt generation and assisted workflows
 
 Choose Qwen-VL for local prompt generation and enhancement. The integrated variants combine it with video generation; the prompt-builder variants provide tools for composing prompts and organizing reference media.
 
@@ -61,7 +47,7 @@ Choose Qwen-VL for local prompt generation and enhancement. The integrated varia
 
 - The clips below demonstrate output from the standard and advanced workflows available on the pod.
 - Video and audio are generated directly by the model no additional lora's were used.
-- Person reference images were generated using [Krea-2 or Qwen Image 2.1](ComfyUI_image.md).
+- Person reference images were generated using [Krea-2, Qwen Image 2.1 and Minimax-H3-Image] (ComfyUI_image.md).
 - Animation reference characters (Elsa, Anna, Ken, Barbie) used for workflow demonstration purpose only.
 
 <a id="ref2va_1"></a>
@@ -96,7 +82,11 @@ Choose Qwen-VL for local prompt generation and enhancement. The integrated varia
 </div>
 
 <a id="prefixstream-continuation"></a>
-**PrefixStream continuation**
+**PrefixStream continuation + QWEN VL prompt enhancer**
+
+- Low resolution example.
+- No lora used.
+- Seven 15 seconds clips with overlap.
 
 <div style="text-align: center;">
   <video controls preload="metadata" style="width: 100%; max-width: 720px; height: auto;">

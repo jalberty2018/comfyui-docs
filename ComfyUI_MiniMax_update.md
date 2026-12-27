@@ -17,6 +17,7 @@
 - Removed multi-shot due to compatibility problems with PrefixStream.
 - Added workflows for PrefixStream.
 - Updated llama-cpp to 1.2.0-dev
+- Changed heretic/uncensored prompt enhancer from Qwen 3.8 to Qwen 4.0
 
 ## 15122026
 
