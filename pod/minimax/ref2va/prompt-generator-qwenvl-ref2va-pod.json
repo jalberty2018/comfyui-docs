@@ -18,6 +18,9 @@
       "flags": {},
       "order": 3,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "MiniMaxH3ReferenceSplitter"
+      },
       "inputs": [
         {
           "name": "references",
@@ -141,9 +144,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "MiniMaxH3ReferenceSplitter"
-      },
       "color": "#222",
       "bgcolor": "#000"
     },
@@ -161,6 +161,9 @@
       "flags": {},
       "order": 0,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "MiniMaxH3MediaLoader"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -171,9 +174,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "MiniMaxH3MediaLoader"
-      },
       "widgets_values": [
         "[]",
         null,
@@ -203,6 +203,9 @@
       "flags": {},
       "order": 7,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
       "inputs": [
         {
           "name": "source",
@@ -217,9 +220,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "PreviewAny"
-      },
       "widgets_values": [],
       "widgets_values_named": {},
       "color": "#222",
@@ -239,6 +239,9 @@
       "flags": {},
       "order": 6,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
       "inputs": [
         {
           "name": "source",
@@ -253,9 +256,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "PreviewAny"
-      },
       "widgets_values": [],
       "widgets_values_named": {},
       "color": "#222",
@@ -275,6 +275,9 @@
       "flags": {},
       "order": 1,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -286,9 +289,6 @@
         }
       ],
       "title": "Prompt",
-      "properties": {
-        "Node name for S&R": "PrimitiveStringMultiline"
-      },
       "widgets_values": [
         "Girl referenced in picture 1 dancing\n\n"
       ],
@@ -312,6 +312,9 @@
       "flags": {},
       "order": 5,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
       "inputs": [
         {
           "name": "source",
@@ -327,9 +330,6 @@
         }
       ],
       "title": "Final prompt to copy",
-      "properties": {
-        "Node name for S&R": "PreviewAny"
-      },
       "widgets_values": [],
       "widgets_values_named": {},
       "color": "#223",
@@ -344,12 +344,28 @@
       ],
       "size": [
         502.1351127776645,
-        1301.9474432779775
+        746
       ],
       "flags": {},
       "order": 4,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "QwenH3PromptLocal"
+      },
       "inputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 30
+        },
+        {
+          "name": "reference_images",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
         {
           "label": "reference_image_0",
           "name": "reference_images.reference_image_0",
@@ -394,21 +410,6 @@
           "link": 23
         },
         {
-          "label": "reference_video_0",
-          "name": "reference_videos.reference_video_0",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 26
-        },
-        {
-          "name": "prompt",
-          "type": "STRING",
-          "widget": {
-            "name": "prompt"
-          },
-          "link": 30
-        },
-        {
           "name": "reference_images.reference_image_7",
           "shape": 7,
           "type": "IMAGE",
@@ -419,6 +420,18 @@
           "shape": 7,
           "type": "IMAGE",
           "link": 25
+        },
+        {
+          "name": "reference_videos",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "label": "reference_video_0",
+          "name": "reference_videos.reference_video_0",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 26
         },
         {
           "name": "reference_videos.reference_video_1",
@@ -456,15 +469,12 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "QwenH3PromptLocal"
-      },
       "widgets_values": [
         "Describe the video or production task.",
         "h3-prompt-writing",
         10,
-        "qwen3.8-27b-uncensored-fp8-q4_k_m.gguf",
-        "mmproj-F16.gguf",
+        "Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf",
+        "mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf",
         false,
         "medium",
         514032268383744,
@@ -483,8 +493,8 @@
         "prompt": "Describe the video or production task.",
         "skill": "h3-prompt-writing",
         "duration": 10,
-        "llm_model": "qwen3.8-27b-uncensored-fp8-q4_k_m.gguf",
-        "vision_model": "mmproj-F16.gguf",
+        "llm_model": "Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf",
+        "vision_model": "mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf",
         "think_mode": false,
         "reasoning_effort": "medium",
         "seed": 514032268383744,
@@ -516,10 +526,10 @@
       "flags": {},
       "order": 2,
       "mode": 0,
+      "properties": {},
       "inputs": [],
       "outputs": [],
       "title": "RunPod templates and manual provisioning",
-      "properties": {},
       "widgets_values": [
         "# RunPod templates\n\nMiniMax H3 FL2VA and Ref2VA each have two RunPod templates:\n\n- **Standard:** Manual provision prompt enhancer used by this workflow\n- **Plus QWEN prompt enhancer:** provisions the local Qwen3.8 GGUF prompt enhancer used by this workflow.\n\n## FL2VA\n\n- [Deploy MiniMax H3 FL2VA](https://console.runpod.io/deploy?template=v7b5g03csk&ref=se4tkc5o)\n- [Deploy MiniMax H3 FL2VA plus prompt enhancer](https://console.runpod.io/hub/template/a1nkufhzxq?ref=se4tkc5o)\n\n## Ref2VA\n\n- [Deploy MiniMax H3 Ref2VA](https://console.runpod.io/deploy?template=6qtfx7lxgc&ref=se4tkc5o)\n- [Deploy MiniMax H3 Ref2VA plus prompt enhancer](https://console.runpod.io/hub/template/pcsqepl6kt?ref=se4tkc5o)\n\n# Manual Qwen3.8 prompt-enhancer download\n\nThe **plus prompt enhancer** template provisions these files automatically. For manual installation:\n\n```bash\nmkdir -p /workspace/ComfyUI/models/LLM/Qwen3.8\n\nhf download theresa00l/Qwen3.8-27B-Uncensored-FP8-Q4_K_M-GGUF \\\n  qwen3.8-27b-uncensored-fp8-q4_k_m.gguf \\\n  --local-dir /workspace/ComfyUI/models/LLM/Qwen3.8\n\nhf download unsloth/Qwen3.8-27B-GGUF \\\n  mmproj-F16.gguf \\\n  --local-dir /workspace/ComfyUI/models/LLM/Qwen3.8\n```\n\nRefresh (press r) after downloading.\n\n"
       ],
@@ -564,11 +574,19 @@
       "H3_REFS"
     ],
     [
+      30,
+      7,
+      0,
+      10,
+      0,
+      "STRING"
+    ],
+    [
       17,
       6,
       0,
       10,
-      0,
+      2,
       "IMAGE"
     ],
     [
@@ -576,7 +594,7 @@
       6,
       1,
       10,
-      1,
+      3,
       "IMAGE"
     ],
     [
@@ -584,7 +602,7 @@
       6,
       2,
       10,
-      2,
+      4,
       "IMAGE"
     ],
     [
@@ -592,7 +610,7 @@
       6,
       3,
       10,
-      3,
+      5,
       "IMAGE"
     ],
     [
@@ -600,7 +618,7 @@
       6,
       4,
       10,
-      4,
+      6,
       "IMAGE"
     ],
     [
@@ -608,7 +626,7 @@
       6,
       5,
       10,
-      5,
+      7,
       "IMAGE"
     ],
     [
@@ -616,24 +634,8 @@
       6,
       6,
       10,
-      6,
-      "IMAGE"
-    ],
-    [
-      26,
-      6,
-      9,
-      10,
-      7,
-      "IMAGE"
-    ],
-    [
-      30,
-      7,
-      0,
-      10,
       8,
-      "STRING"
+      "IMAGE"
     ],
     [
       24,
@@ -652,11 +654,19 @@
       "IMAGE"
     ],
     [
+      26,
+      6,
+      9,
+      10,
+      12,
+      "IMAGE"
+    ],
+    [
       27,
       6,
       10,
       10,
-      11,
+      13,
       "IMAGE"
     ],
     [
@@ -664,7 +674,7 @@
       6,
       11,
       10,
-      12,
+      14,
       "IMAGE"
     ]
   ],
@@ -674,11 +684,11 @@
     "ds": {
       "scale": 0.717359452772975,
       "offset": [
-        538.4091066172562,
-        -265.94176086338814
+        492.68588143888934,
+        152.25862506634445
       ]
     },
-    "frontendVersion": "1.58.5",
+    "frontendVersion": "1.62.3",
     "VHS_latentpreview": true,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,

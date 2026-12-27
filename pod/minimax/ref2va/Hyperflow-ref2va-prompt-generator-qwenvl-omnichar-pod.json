@@ -1,5 +1,5 @@
 {
-  "id": "e3f2b845-8f2c-4b5a-9caf-eac1029d3e7e",
+  "id": "c5da7aad-ca86-4360-ab3e-34c829618340",
   "revision": 0,
   "last_node_id": 314,
   "last_link_id": 555,
@@ -20,6 +20,10 @@
       },
       "order": 0,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -31,10 +35,6 @@
         }
       ],
       "title": "Get_CLIP",
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes"
-      },
       "widgets_values": [
         "CLIP"
       ],
@@ -60,6 +60,10 @@
       },
       "order": 1,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -71,10 +75,6 @@
         }
       ],
       "title": "Get_VAE_VIDEO",
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes"
-      },
       "widgets_values": [
         "VAE_VIDEO"
       ],
@@ -100,6 +100,10 @@
       },
       "order": 2,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -111,10 +115,6 @@
         }
       ],
       "title": "Get_MODEL",
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes"
-      },
       "widgets_values": [
         "MODEL"
       ],
@@ -138,6 +138,9 @@
       "flags": {},
       "order": 3,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "RandomNoise"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -148,9 +151,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "RandomNoise"
-      },
       "widgets_values": [
         263094528982230,
         "randomize"
@@ -171,92 +171,19 @@
       ],
       "size": [
         400,
-        564
+        484
       ],
       "flags": {},
       "order": 48,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "MiniMaxH3ReferenceToVideo"
+      },
       "inputs": [
         {
           "name": "clip",
           "type": "CLIP",
           "link": 297
-        },
-        {
-          "name": "vae",
-          "shape": 7,
-          "type": "VAE",
-          "link": 298
-        },
-        {
-          "name": "audio_vae",
-          "shape": 7,
-          "type": "VAE",
-          "link": 307
-        },
-        {
-          "label": "ref_image_0",
-          "name": "ref_images.ref_image_0",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 496
-        },
-        {
-          "name": "ref_images.ref_image_1",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 497
-        },
-        {
-          "name": "ref_images.ref_image_2",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 498
-        },
-        {
-          "label": "ref_video_0",
-          "name": "ref_videos.ref_video_0",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": null
-        },
-        {
-          "label": "ref_video_audio_0",
-          "name": "ref_video_audios.ref_video_audio_0",
-          "shape": 7,
-          "type": "AUDIO",
-          "link": null
-        },
-        {
-          "name": "ref_video_audios.ref_video_audio_1",
-          "shape": 7,
-          "type": "AUDIO",
-          "link": null
-        },
-        {
-          "name": "ref_video_audios.ref_video_audio_2",
-          "shape": 7,
-          "type": "AUDIO",
-          "link": null
-        },
-        {
-          "label": "ref_audio_0",
-          "name": "ref_audios.ref_audio_0",
-          "shape": 7,
-          "type": "AUDIO",
-          "link": 444
-        },
-        {
-          "name": "ref_audios.ref_audio_1",
-          "shape": 7,
-          "type": "AUDIO",
-          "link": null
-        },
-        {
-          "name": "ref_audios.ref_audio_2",
-          "shape": 7,
-          "type": "AUDIO",
-          "link": null
         },
         {
           "name": "prompt",
@@ -289,6 +216,42 @@
             "name": "length"
           },
           "link": 304
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 298
+        },
+        {
+          "name": "audio_vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 307
+        },
+        {
+          "name": "ref_images",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "label": "ref_image_0",
+          "name": "ref_images.ref_image_0",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 496
+        },
+        {
+          "name": "ref_images.ref_image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 497
+        },
+        {
+          "name": "ref_images.ref_image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 498
         },
         {
           "name": "ref_images.ref_image_3",
@@ -325,6 +288,48 @@
           "shape": 7,
           "type": "IMAGE",
           "link": 504
+        },
+        {
+          "name": "ref_videos",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "label": "ref_video_0",
+          "name": "ref_videos.ref_video_0",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "ref_video_audios",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "label": "ref_video_audio_0",
+          "name": "ref_video_audios.ref_video_audio_0",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "ref_audios",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "label": "ref_audio_0",
+          "name": "ref_audios.ref_audio_0",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 444
+        },
+        {
+          "name": "ref_audios.ref_audio_1",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
         }
       ],
       "outputs": [
@@ -343,9 +348,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "MiniMaxH3ReferenceToVideo"
-      },
       "widgets_values": [
         "",
         1344,
@@ -377,6 +379,9 @@
       "flags": {},
       "order": 50,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "BasicGuider"
+      },
       "inputs": [
         {
           "name": "model",
@@ -398,9 +403,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "BasicGuider"
-      },
       "color": "#2a363b",
       "bgcolor": "#3f5159"
     },
@@ -420,6 +422,10 @@
       },
       "order": 4,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -431,10 +437,6 @@
         }
       ],
       "title": "Get_VAE_AUDIO",
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes"
-      },
       "widgets_values": [
         "VAE_AUDIO"
       ],
@@ -458,6 +460,9 @@
       "flags": {},
       "order": 5,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "KSamplerSelect"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -468,9 +473,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "KSamplerSelect"
-      },
       "widgets_values": [
         "euler"
       ],
@@ -494,6 +496,9 @@
       "flags": {},
       "order": 47,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
       "inputs": [
         {
           "name": "source",
@@ -511,9 +516,6 @@
         }
       ],
       "title": "Final prompt",
-      "properties": {
-        "Node name for S&R": "PreviewAny"
-      },
       "widgets_values": [],
       "widgets_values_named": {},
       "color": "#233",
@@ -533,6 +535,9 @@
       "flags": {},
       "order": 6,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -544,9 +549,6 @@
         }
       ],
       "title": "User Prompt",
-      "properties": {
-        "Node name for S&R": "PrimitiveStringMultiline"
-      },
       "widgets_values": [
         "One shot video where a girl is sensual dancing from 3 angles accentuating her body and movements."
       ],
@@ -570,10 +572,10 @@
       "flags": {},
       "order": 7,
       "mode": 0,
+      "properties": {},
       "inputs": [],
       "outputs": [],
       "title": "Note: Size Settings Reference",
-      "properties": {},
       "widgets_values": [
         "| megapixels | Aspect | Output (multiple=32) |\n|---|---|---|\n| 0.2 | 16:9 | 608 x 352 |\n| 0.3 | 16:9 | 736 x 416 |\n| 0.4 | 16:9 | 864 x 480 |\n| 0.5 | 16:9 | 960 x 544 |\n| 0.6 | 16:9 | 1056 x 608 |\n| 0.7 | 16:9 | 1152 x 640 |\n| 0.8 | 16:9 | 1216 x 672 |\n| 0.9 | 16:9 | 1280 x 736 |\n| 0.98 | 16:9 | 1344 x 768 |\n| 1.0 | 16:9 | 1376 x 768 |\n| 1.2 | 16:9 | 1504 x 832 |\n| 1.5 | 16:9 | 1664 x 928 |\n| 1.8 | 16:9 | 1824 x 1024 |\n| 2.0 | 16:9 | 1920 x 1088 |\n"
       ],
@@ -599,6 +601,10 @@
       },
       "order": 8,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -610,10 +616,6 @@
         }
       ],
       "title": "Get_VAE_AUDIO",
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes"
-      },
       "widgets_values": [
         "VAE_AUDIO"
       ],
@@ -632,12 +634,36 @@
       ],
       "size": [
         687.7857530025829,
-        957.2094885993965
+        706
       ],
       "flags": {},
       "order": 45,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "QwenH3PromptLocal"
+      },
       "inputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 481
+        },
+        {
+          "name": "duration",
+          "type": "FLOAT",
+          "widget": {
+            "name": "duration"
+          },
+          "link": 388
+        },
+        {
+          "name": "reference_images",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
         {
           "label": "reference_image_0",
           "name": "reference_images.reference_image_0",
@@ -656,41 +682,6 @@
           "shape": 7,
           "type": "IMAGE",
           "link": 489
-        },
-        {
-          "label": "reference_video_0",
-          "name": "reference_videos.reference_video_0",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": null
-        },
-        {
-          "name": "reference_videos.reference_video_1",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": null
-        },
-        {
-          "name": "reference_videos.reference_video_2",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": null
-        },
-        {
-          "name": "prompt",
-          "type": "STRING",
-          "widget": {
-            "name": "prompt"
-          },
-          "link": 481
-        },
-        {
-          "name": "duration",
-          "type": "FLOAT",
-          "widget": {
-            "name": "duration"
-          },
-          "link": 388
         },
         {
           "name": "reference_images.reference_image_3",
@@ -727,6 +718,18 @@
           "shape": 7,
           "type": "IMAGE",
           "link": 495
+        },
+        {
+          "name": "reference_videos",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "label": "reference_video_0",
+          "name": "reference_videos.reference_video_0",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
         }
       ],
       "outputs": [
@@ -748,15 +751,12 @@
           "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "QwenH3PromptLocal"
-      },
       "widgets_values": [
         "Describe the video or production task.",
         "h3-prompt-writing",
         10,
-        "qwen3.8-27b-uncensored-fp8-q4_k_m.gguf",
-        "mmproj-F16.gguf",
+        "Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf",
+        "mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf",
         false,
         "medium",
         349840281516894,
@@ -775,8 +775,8 @@
         "prompt": "Describe the video or production task.",
         "skill": "h3-prompt-writing",
         "duration": 10,
-        "llm_model": "qwen3.8-27b-uncensored-fp8-q4_k_m.gguf",
-        "vision_model": "mmproj-F16.gguf",
+        "llm_model": "Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf",
+        "vision_model": "mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf",
         "think_mode": false,
         "reasoning_effort": "medium",
         "seed": 349840281516894,
@@ -808,16 +808,6 @@
       "flags": {},
       "order": 9,
       "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            415
-          ]
-        }
-      ],
       "properties": {
         "Node name for S&R": "UNETLoader",
         "cnr_id": "comfy-core",
@@ -828,6 +818,16 @@
           "version": "7.8"
         }
       },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            415
+          ]
+        }
+      ],
       "widgets_values": [
         "minimax_h3_ref2va_int8_convrot.safetensors",
         "default"
@@ -853,16 +853,6 @@
       "flags": {},
       "order": 10,
       "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "CLIP",
-          "type": "CLIP",
-          "links": [
-            412
-          ]
-        }
-      ],
       "properties": {
         "Node name for S&R": "CLIPLoader",
         "models": [
@@ -873,6 +863,16 @@
           }
         ]
       },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            412
+          ]
+        }
+      ],
       "widgets_values": [
         "qwen3vl_32b_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
         "minimax",
@@ -900,6 +900,16 @@
       "flags": {},
       "order": 11,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "models": [
+          {
+            "name": "minimax_h3_video_vae_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors",
+            "directory": "vae"
+          }
+        ]
+      },
       "inputs": [],
       "outputs": [
         {
@@ -911,16 +921,6 @@
         }
       ],
       "title": "Load VAE video",
-      "properties": {
-        "Node name for S&R": "VAELoader",
-        "models": [
-          {
-            "name": "minimax_h3_video_vae_int8_convrot.safetensors",
-            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors",
-            "directory": "vae"
-          }
-        ]
-      },
       "widgets_values": [
         "minimax_h3_video_vae_int8_convrot.safetensors"
       ],
@@ -944,6 +944,16 @@
       "flags": {},
       "order": 12,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "models": [
+          {
+            "name": "minimax_h3_audio_vae_fp32.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "directory": "vae"
+          }
+        ]
+      },
       "inputs": [],
       "outputs": [
         {
@@ -955,16 +965,6 @@
         }
       ],
       "title": "Load VAE audio",
-      "properties": {
-        "Node name for S&R": "VAELoader",
-        "models": [
-          {
-            "name": "minimax_h3_audio_vae_fp32.safetensors",
-            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors",
-            "directory": "vae"
-          }
-        ]
-      },
       "widgets_values": [
         "minimax_h3_audio_vae_fp32.safetensors"
       ],
@@ -990,6 +990,11 @@
       },
       "order": 30,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "CLIP"
+      },
       "inputs": [
         {
           "name": "CLIP",
@@ -1005,11 +1010,6 @@
         }
       ],
       "title": "Set_CLIP",
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes",
-        "previousName": "CLIP"
-      },
       "widgets_values": [
         "CLIP"
       ],
@@ -1035,6 +1035,11 @@
       },
       "order": 31,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "VAE_VIDEO"
+      },
       "inputs": [
         {
           "name": "VAE",
@@ -1050,11 +1055,6 @@
         }
       ],
       "title": "Set_VAE_VIDEO",
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes",
-        "previousName": "VAE_VIDEO"
-      },
       "widgets_values": [
         "VAE_VIDEO"
       ],
@@ -1080,6 +1080,11 @@
       },
       "order": 32,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "VAE_AUDIO"
+      },
       "inputs": [
         {
           "name": "VAE",
@@ -1095,11 +1100,6 @@
         }
       ],
       "title": "Set_VAE_AUDIO",
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes",
-        "previousName": "VAE_AUDIO"
-      },
       "widgets_values": [
         "VAE_AUDIO"
       ],
@@ -1123,6 +1123,16 @@
       "flags": {},
       "order": 29,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "ModelAttentionBackend",
+        "cnr_id": "comfy-core",
+        "ver": "0.34.0",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
       "inputs": [
         {
           "name": "model",
@@ -1139,16 +1149,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "ModelAttentionBackend",
-        "cnr_id": "comfy-core",
-        "ver": "0.34.0",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.8"
-        }
-      },
       "widgets_values": [
         "comfy kitchen attention"
       ],
@@ -1172,6 +1172,16 @@
       "flags": {},
       "order": 37,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "BlockSparseAttention",
+        "cnr_id": "comfy-core",
+        "ver": "0.35.0",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
       "inputs": [
         {
           "name": "model",
@@ -1188,16 +1198,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "BlockSparseAttention",
-        "cnr_id": "comfy-core",
-        "ver": "0.35.0",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.8"
-        }
-      },
       "widgets_values": [
         "sol-attn",
         1,
@@ -1237,6 +1237,16 @@
       "flags": {},
       "order": 42,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "MiniMaxChunkFeedForward",
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "1.5.0",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
       "inputs": [
         {
           "name": "model",
@@ -1253,16 +1263,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "MiniMaxChunkFeedForward",
-        "cnr_id": "comfyui-kjnodes",
-        "ver": "1.5.0",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.8"
-        }
-      },
       "widgets_values": [
         2,
         4096
@@ -1290,6 +1290,11 @@
       },
       "order": 46,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "MODEL"
+      },
       "inputs": [
         {
           "name": "MODEL",
@@ -1305,11 +1310,6 @@
         }
       ],
       "title": "Set_MODEL",
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes",
-        "previousName": "MODEL"
-      },
       "widgets_values": [
         "MODEL"
       ],
@@ -1333,6 +1333,14 @@
       "flags": {},
       "order": 44,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "Lora Loader (LoraManager)",
+        "__lm_widget_ids": [
+          "__lm_autocomplete_meta_text",
+          "text",
+          "loras"
+        ]
+      },
       "inputs": [
         {
           "name": "model",
@@ -1376,14 +1384,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "Lora Loader (LoraManager)",
-        "__lm_widget_ids": [
-          "__lm_autocomplete_meta_text",
-          "text",
-          "loras"
-        ]
-      },
       "widgets_values": [
         {
           "version": 1,
@@ -1419,6 +1419,9 @@
       },
       "order": 51,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "SamplerCustomAdvanced"
+      },
       "inputs": [
         {
           "name": "noise",
@@ -1461,9 +1464,6 @@
           "links": []
         }
       ],
-      "properties": {
-        "Node name for S&R": "SamplerCustomAdvanced"
-      },
       "color": "#233",
       "bgcolor": "#355"
     },
@@ -1481,11 +1481,23 @@
       "flags": {},
       "order": 41,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "ModelPreviewOverrideKJ",
+        "kjPovPanelH": 198
+      },
       "inputs": [
         {
           "name": "model",
           "type": "MODEL",
           "link": 422
+        },
+        {
+          "name": "preview_frames",
+          "type": "INT",
+          "widget": {
+            "name": "preview_frames"
+          },
+          "link": 346
         },
         {
           "name": "vae",
@@ -1498,14 +1510,6 @@
           "shape": 7,
           "type": "VAE",
           "link": 386
-        },
-        {
-          "name": "preview_frames",
-          "type": "INT",
-          "widget": {
-            "name": "preview_frames"
-          },
-          "link": 346
         }
       ],
       "outputs": [
@@ -1517,10 +1521,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "ModelPreviewOverrideKJ",
-        "kjPovPanelH": 198
-      },
       "widgets_values": [
         256,
         80,
@@ -1556,6 +1556,9 @@
       "flags": {},
       "order": 28,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "ApplyHyperFlow"
+      },
       "inputs": [
         {
           "name": "model",
@@ -1579,9 +1582,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "ApplyHyperFlow"
-      },
       "widgets_values": [
         "custom_node_hyperflow_8step_v1.0_comfyui.safetensors",
         1,
@@ -1619,10 +1619,19 @@
       },
       "order": 34,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "ComfyMathExpression"
+      },
       "inputs": [
+        {
+          "name": "values",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
         {
           "label": "a",
           "name": "values.a",
+          "shape": 7,
           "type": "FLOAT,INT,BOOLEAN",
           "link": 248
         },
@@ -1653,9 +1662,6 @@
           "links": []
         }
       ],
-      "properties": {
-        "Node name for S&R": "ComfyMathExpression"
-      },
       "widgets_values": [
         "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
       ],
@@ -1677,6 +1683,9 @@
       "flags": {},
       "order": 13,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "ResolutionSelector"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -1694,9 +1703,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "ResolutionSelector"
-      },
       "widgets_values": [
         "3:4 (Portrait Standard)",
         0.8,
@@ -1724,6 +1730,9 @@
       "flags": {},
       "order": 14,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "OmnicharLoadCharacterExternal"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -1734,9 +1743,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "OmnicharLoadCharacterExternal"
-      },
       "widgets_values": [
         "shortblondhaired-1.char",
         "1c27fe7e174c48e1a26946ff662d0eec",
@@ -1761,11 +1767,14 @@
       ],
       "size": [
         400,
-        356
+        380
       ],
       "flags": {},
       "order": 33,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "OmnicharDecodeCharacter"
+      },
       "inputs": [
         {
           "name": "char",
@@ -1818,9 +1827,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "OmnicharDecodeCharacter"
-      },
       "widgets_values": [
         "ordinal",
         "",
@@ -1858,6 +1864,9 @@
       "flags": {},
       "order": 38,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "OmnicharCharacterReferencesSplit"
+      },
       "inputs": [
         {
           "name": "refs",
@@ -1935,9 +1944,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "OmnicharCharacterReferencesSplit"
-      },
       "color": "#323",
       "bgcolor": "#535"
     },
@@ -1955,6 +1961,9 @@
       "flags": {},
       "order": 15,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PrimitiveFloat"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -1967,9 +1976,6 @@
         }
       ],
       "title": "Float (duration)",
-      "properties": {
-        "Node name for S&R": "PrimitiveFloat"
-      },
       "widgets_values": [
         10
       ],
@@ -1993,9 +1999,9 @@
       "flags": {},
       "order": 16,
       "mode": 0,
+      "properties": {},
       "inputs": [],
       "outputs": [],
-      "properties": {},
       "widgets_values": [
         "# Encode your charfile with the workflow \"omnichar-character-encode-pod\" or use one of [omnichar](https://www.omnichar.org/)"
       ],
@@ -2019,6 +2025,9 @@
       "flags": {},
       "order": 39,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "OmnicharCharacterReferencesSplit"
+      },
       "inputs": [
         {
           "name": "refs",
@@ -2096,9 +2105,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "OmnicharCharacterReferencesSplit"
-      },
       "color": "#232",
       "bgcolor": "#353"
     },
@@ -2118,6 +2124,11 @@
       },
       "order": 49,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "SetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes",
+        "previousName": "CONDITIONING"
+      },
       "inputs": [
         {
           "name": "CONDITIONING",
@@ -2135,11 +2146,6 @@
         }
       ],
       "title": "Set_CONDITIONING",
-      "properties": {
-        "Node name for S&R": "SetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes",
-        "previousName": "CONDITIONING"
-      },
       "widgets_values": [
         "CONDITIONING"
       ],
@@ -2165,6 +2171,9 @@
       },
       "order": 43,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "StringConcatenate"
+      },
       "inputs": [
         {
           "name": "string_a",
@@ -2192,9 +2201,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "StringConcatenate"
-      },
       "widgets_values": [
         "",
         "",
@@ -2222,6 +2228,9 @@
       "flags": {},
       "order": 40,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
       "inputs": [
         {
           "name": "source",
@@ -2239,9 +2248,6 @@
         }
       ],
       "title": "Omnichar reference information send to vlm encoder.",
-      "properties": {
-        "Node name for S&R": "PreviewAny"
-      },
       "widgets_values": [],
       "widgets_values_named": {},
       "color": "#223",
@@ -2263,6 +2269,10 @@
       },
       "order": 17,
       "mode": 2,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -2274,10 +2284,6 @@
         }
       ],
       "title": "Get_MODEL",
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes"
-      },
       "widgets_values": [
         "MODEL"
       ],
@@ -2301,6 +2307,9 @@
       "flags": {},
       "order": 18,
       "mode": 2,
+      "properties": {
+        "Node name for S&R": "KSamplerSelect"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -2311,9 +2320,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "KSamplerSelect"
-      },
       "widgets_values": [
         "euler"
       ],
@@ -2339,6 +2345,23 @@
       },
       "order": 52,
       "mode": 2,
+      "properties": {
+        "Node name for S&R": "LTXVSeparateAVLatent",
+        "cnr_id": "comfy-core",
+        "ver": "0.5.1",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        },
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
       "inputs": [
         {
           "label": "av_latent",
@@ -2365,23 +2388,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "LTXVSeparateAVLatent",
-        "cnr_id": "comfy-core",
-        "ver": "0.5.1",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.5.2",
-          "input_ue_unconnectable": {}
-        },
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65
-      },
       "color": "#233",
       "bgcolor": "#355"
     },
@@ -2399,6 +2405,9 @@
       "flags": {},
       "order": 53,
       "mode": 2,
+      "properties": {
+        "Node name for S&R": "MinimaxH3LatentUpscaler3D"
+      },
       "inputs": [
         {
           "name": "latent",
@@ -2415,9 +2424,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "MinimaxH3LatentUpscaler3D"
-      },
       "widgets_values": [
         "minimax_h3_latent_upscaler_3d_conv_v1_fp16.safetensors",
         "megapixels",
@@ -2457,6 +2463,23 @@
       },
       "order": 54,
       "mode": 2,
+      "properties": {
+        "Node name for S&R": "LTXVConcatAVLatent",
+        "cnr_id": "comfy-core",
+        "ver": "0.5.1",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        },
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
       "inputs": [
         {
           "label": "video_latent",
@@ -2481,23 +2504,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "LTXVConcatAVLatent",
-        "cnr_id": "comfy-core",
-        "ver": "0.5.1",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.5.2",
-          "input_ue_unconnectable": {}
-        },
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65
-      },
       "color": "#233",
       "bgcolor": "#355"
     },
@@ -2515,6 +2521,16 @@
       "flags": {},
       "order": 35,
       "mode": 2,
+      "properties": {
+        "Node name for S&R": "BasicGuider",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.2",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
       "inputs": [
         {
           "name": "model",
@@ -2536,16 +2552,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "BasicGuider",
-        "cnr_id": "comfy-core",
-        "ver": "0.33.2",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.8",
-          "input_ue_unconnectable": {}
-        }
-      },
       "color": "#432",
       "bgcolor": "#653"
     },
@@ -2565,6 +2571,10 @@
       },
       "order": 19,
       "mode": 2,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -2576,10 +2586,6 @@
         }
       ],
       "title": "Get_CONDITIONING",
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes"
-      },
       "widgets_values": [
         "CONDITIONING"
       ],
@@ -2605,6 +2611,9 @@
       },
       "order": 20,
       "mode": 2,
+      "properties": {
+        "Node name for S&R": "RandomNoise"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -2615,9 +2624,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "RandomNoise"
-      },
       "widgets_values": [
         94301379482764,
         "randomize"
@@ -2643,6 +2649,23 @@
       "flags": {},
       "order": 21,
       "mode": 2,
+      "properties": {
+        "Node name for S&R": "ManualSigmas",
+        "cnr_id": "comfy-core",
+        "ver": "0.5.1",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        },
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
       "inputs": [
         {
           "label": "sigmas",
@@ -2665,23 +2688,6 @@
         }
       ],
       "title": "5 step Sigmas",
-      "properties": {
-        "Node name for S&R": "ManualSigmas",
-        "cnr_id": "comfy-core",
-        "ver": "0.5.1",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.5.2",
-          "input_ue_unconnectable": {}
-        },
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65
-      },
       "widgets_values": [
         "0.9231, 0.8780, 0.8000, 0.6316, 0.3158, 0.0000"
       ],
@@ -2705,6 +2711,23 @@
       "flags": {},
       "order": 22,
       "mode": 2,
+      "properties": {
+        "Node name for S&R": "ManualSigmas",
+        "cnr_id": "comfy-core",
+        "ver": "0.5.1",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        },
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
       "inputs": [
         {
           "label": "sigmas",
@@ -2725,23 +2748,6 @@
         }
       ],
       "title": "3 step Sigmas",
-      "properties": {
-        "Node name for S&R": "ManualSigmas",
-        "cnr_id": "comfy-core",
-        "ver": "0.5.1",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.5.2",
-          "input_ue_unconnectable": {}
-        },
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65
-      },
       "widgets_values": [
         "0.9035, 0.6316, 0.3158, 0.0000"
       ],
@@ -2765,6 +2771,23 @@
       "flags": {},
       "order": 23,
       "mode": 2,
+      "properties": {
+        "Node name for S&R": "ManualSigmas",
+        "cnr_id": "comfy-core",
+        "ver": "0.5.1",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        },
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
       "inputs": [
         {
           "label": "sigmas",
@@ -2785,23 +2808,6 @@
         }
       ],
       "title": "4 step Sigmas",
-      "properties": {
-        "Node name for S&R": "ManualSigmas",
-        "cnr_id": "comfy-core",
-        "ver": "0.5.1",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.5.2",
-          "input_ue_unconnectable": {}
-        },
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65
-      },
       "widgets_values": [
         "0.9035, 0.8000, 0.6316, 0.3158, 0.0000"
       ],
@@ -2827,6 +2833,7 @@
       },
       "order": 56,
       "mode": 0,
+      "properties": {},
       "inputs": [
         {
           "dir": 3,
@@ -2871,7 +2878,6 @@
           ]
         }
       ],
-      "properties": {},
       "color": "#323",
       "bgcolor": "#535"
     },
@@ -2889,6 +2895,16 @@
       "flags": {},
       "order": 55,
       "mode": 2,
+      "properties": {
+        "Node name for S&R": "SamplerCustomAdvanced",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.2",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
       "inputs": [
         {
           "name": "noise",
@@ -2930,16 +2946,6 @@
           "links": []
         }
       ],
-      "properties": {
-        "Node name for S&R": "SamplerCustomAdvanced",
-        "cnr_id": "comfy-core",
-        "ver": "0.33.2",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.8",
-          "input_ue_unconnectable": {}
-        }
-      },
       "color": "#222",
       "bgcolor": "#000"
     },
@@ -2959,6 +2965,10 @@
       },
       "order": 24,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -2970,10 +2980,6 @@
         }
       ],
       "title": "Get_VAE_AUDIO",
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes"
-      },
       "widgets_values": [
         "VAE_AUDIO"
       ],
@@ -2999,6 +3005,10 @@
       },
       "order": 25,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "GetNode",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -3010,10 +3020,6 @@
         }
       ],
       "title": "Get_VAE_VIDEO",
-      "properties": {
-        "Node name for S&R": "GetNode",
-        "aux_id": "kijai/ComfyUI-KJNodes"
-      },
       "widgets_values": [
         "VAE_VIDEO"
       ],
@@ -3039,6 +3045,9 @@
       },
       "order": 57,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
       "inputs": [
         {
           "name": "samples",
@@ -3060,9 +3069,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "VAEDecode"
-      },
       "color": "#2a363b",
       "bgcolor": "#3f5159"
     },
@@ -3082,6 +3088,9 @@
       },
       "order": 58,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAEDecodeAudio"
+      },
       "inputs": [
         {
           "name": "samples",
@@ -3103,9 +3112,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "VAEDecodeAudio"
-      },
       "color": "#2a363b",
       "bgcolor": "#3f5159"
     },
@@ -3123,6 +3129,9 @@
       "flags": {},
       "order": 26,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PrimitiveInt"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -3135,9 +3144,6 @@
         }
       ],
       "title": "Frame multiplyer",
-      "properties": {
-        "Node name for S&R": "PrimitiveInt"
-      },
       "widgets_values": [
         2,
         "fixed"
@@ -3163,6 +3169,9 @@
       "flags": {},
       "order": 27,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PrimitiveFloat"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -3174,9 +3183,6 @@
         }
       ],
       "title": "Resolution multiplyer",
-      "properties": {
-        "Node name for S&R": "PrimitiveFloat"
-      },
       "widgets_values": [
         1.2
       ],
@@ -3202,7 +3208,15 @@
       },
       "order": 36,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "SimpleCalculatorKJ"
+      },
       "inputs": [
+        {
+          "name": "variables",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
         {
           "name": "variables.a",
           "shape": 7,
@@ -3241,9 +3255,6 @@
           "links": []
         }
       ],
-      "properties": {
-        "Node name for S&R": "SimpleCalculatorKJ"
-      },
       "widgets_values": [
         "a * 24"
       ],
@@ -3267,17 +3278,14 @@
       "flags": {},
       "order": 61,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "CreateVideoExternalFFmpegNVENC"
+      },
       "inputs": [
         {
           "name": "images",
           "type": "IMAGE",
           "link": 552
-        },
-        {
-          "name": "audio",
-          "shape": 7,
-          "type": "AUDIO",
-          "link": 544
         },
         {
           "name": "fps",
@@ -3286,6 +3294,12 @@
             "name": "fps"
           },
           "link": 545
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 544
         }
       ],
       "outputs": [
@@ -3307,9 +3321,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "CreateVideoExternalFFmpegNVENC"
-      },
       "widgets_values": [
         30,
         "auto",
@@ -3355,6 +3366,9 @@
       "flags": {},
       "order": 59,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "RTXVideoSuperResolution"
+      },
       "inputs": [
         {
           "name": "images",
@@ -3379,9 +3393,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "RTXVideoSuperResolution"
-      },
       "widgets_values": [
         "scale by multiplier",
         2,
@@ -3413,6 +3424,9 @@
       "flags": {},
       "order": 60,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "RTXVideoFrameGeneration"
+      },
       "inputs": [
         {
           "name": "images",
@@ -3437,9 +3451,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "RTXVideoFrameGeneration"
-      },
       "widgets_values": [
         "frame rate multiplier",
         2,
@@ -3473,6 +3484,9 @@
       "flags": {},
       "order": 62,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "SaveVideoPreviewSwitch"
+      },
       "inputs": [
         {
           "name": "video",
@@ -3492,20 +3506,19 @@
           "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "SaveVideoPreviewSwitch"
-      },
       "widgets_values": [
         "video/ComfyUI",
         "auto",
         "auto",
+        false,
         false
       ],
       "widgets_values_named": {
         "filename_prefix": "video/ComfyUI",
         "format": "auto",
         "codec": "auto",
-        "hide_preview": false
+        "hide_preview": false,
+        "auto_download": false
       },
       "color": "#222",
       "bgcolor": "#000"
@@ -3559,14 +3572,6 @@
       195,
       0,
       "STRING"
-    ],
-    [
-      386,
-      153,
-      0,
-      186,
-      2,
-      "VAE"
     ],
     [
       412,
@@ -3817,22 +3822,6 @@
       "VAE"
     ],
     [
-      544,
-      306,
-      0,
-      310,
-      1,
-      "AUDIO"
-    ],
-    [
-      545,
-      309,
-      0,
-      310,
-      2,
-      "FLOAT"
-    ],
-    [
       547,
       135,
       0,
@@ -3847,6 +3836,46 @@
       310,
       0,
       "IMAGE"
+    ],
+    [
+      555,
+      310,
+      0,
+      314,
+      0,
+      "VIDEO"
+    ],
+    [
+      416,
+      229,
+      0,
+      230,
+      0,
+      "MODEL"
+    ],
+    [
+      248,
+      134,
+      0,
+      133,
+      1,
+      "FLOAT"
+    ],
+    [
+      528,
+      292,
+      0,
+      293,
+      0,
+      "LATENT"
+    ],
+    [
+      543,
+      307,
+      0,
+      309,
+      1,
+      "INT"
     ],
     [
       550,
@@ -3881,44 +3910,36 @@
       "INT"
     ],
     [
-      555,
-      310,
+      386,
+      153,
       0,
-      314,
-      0,
-      "VIDEO"
+      186,
+      3,
+      "VAE"
     ],
     [
-      416,
-      229,
-      0,
-      230,
-      0,
-      "MODEL"
-    ],
-    [
-      248,
-      134,
-      0,
+      346,
       133,
-      0,
-      "FLOAT"
+      1,
+      186,
+      1,
+      "INT"
     ],
     [
-      528,
-      292,
+      544,
+      306,
       0,
-      293,
-      0,
-      "LATENT"
+      310,
+      2,
+      "AUDIO"
     ],
     [
-      543,
-      307,
-      0,
+      545,
       309,
       0,
-      "INT"
+      310,
+      1,
+      "FLOAT"
     ],
     [
       297,
@@ -3929,59 +3950,11 @@
       "CLIP"
     ],
     [
-      298,
-      152,
-      0,
-      168,
-      1,
-      "VAE"
-    ],
-    [
-      307,
-      171,
-      0,
-      168,
-      2,
-      "VAE"
-    ],
-    [
-      496,
-      237,
-      0,
-      168,
-      3,
-      "IMAGE"
-    ],
-    [
-      497,
-      237,
-      1,
-      168,
-      4,
-      "IMAGE"
-    ],
-    [
-      498,
-      237,
-      2,
-      168,
-      5,
-      "IMAGE"
-    ],
-    [
-      444,
-      236,
-      5,
-      168,
-      10,
-      "AUDIO"
-    ],
-    [
       381,
       195,
       0,
       168,
-      13,
+      1,
       "STRING"
     ],
     [
@@ -3989,7 +3962,7 @@
       169,
       0,
       168,
-      14,
+      2,
       "INT"
     ],
     [
@@ -3997,7 +3970,7 @@
       169,
       1,
       168,
-      15,
+      3,
       "INT"
     ],
     [
@@ -4005,15 +3978,55 @@
       133,
       1,
       168,
-      16,
+      4,
       "INT"
+    ],
+    [
+      298,
+      152,
+      0,
+      168,
+      5,
+      "VAE"
+    ],
+    [
+      307,
+      171,
+      0,
+      168,
+      6,
+      "VAE"
+    ],
+    [
+      496,
+      237,
+      0,
+      168,
+      8,
+      "IMAGE"
+    ],
+    [
+      497,
+      237,
+      1,
+      168,
+      9,
+      "IMAGE"
+    ],
+    [
+      498,
+      237,
+      2,
+      168,
+      10,
+      "IMAGE"
     ],
     [
       499,
       237,
       3,
       168,
-      17,
+      11,
       "IMAGE"
     ],
     [
@@ -4021,7 +4034,7 @@
       237,
       4,
       168,
-      18,
+      12,
       "IMAGE"
     ],
     [
@@ -4029,7 +4042,7 @@
       237,
       5,
       168,
-      19,
+      13,
       "IMAGE"
     ],
     [
@@ -4037,7 +4050,7 @@
       237,
       6,
       168,
-      20,
+      14,
       "IMAGE"
     ],
     [
@@ -4045,7 +4058,7 @@
       237,
       7,
       168,
-      21,
+      15,
       "IMAGE"
     ],
     [
@@ -4053,39 +4066,23 @@
       237,
       8,
       168,
+      16,
+      "IMAGE"
+    ],
+    [
+      444,
+      236,
+      5,
+      168,
       22,
-      "IMAGE"
-    ],
-    [
-      487,
-      238,
-      0,
-      194,
-      0,
-      "IMAGE"
-    ],
-    [
-      488,
-      238,
-      1,
-      194,
-      1,
-      "IMAGE"
-    ],
-    [
-      489,
-      238,
-      2,
-      194,
-      2,
-      "IMAGE"
+      "AUDIO"
     ],
     [
       481,
       265,
       0,
       194,
-      6,
+      0,
       "STRING"
     ],
     [
@@ -4093,15 +4090,39 @@
       134,
       0,
       194,
-      7,
+      1,
       "FLOAT"
+    ],
+    [
+      487,
+      238,
+      0,
+      194,
+      3,
+      "IMAGE"
+    ],
+    [
+      488,
+      238,
+      1,
+      194,
+      4,
+      "IMAGE"
+    ],
+    [
+      489,
+      238,
+      2,
+      194,
+      5,
+      "IMAGE"
     ],
     [
       490,
       238,
       3,
       194,
-      8,
+      6,
       "IMAGE"
     ],
     [
@@ -4109,7 +4130,7 @@
       238,
       4,
       194,
-      9,
+      7,
       "IMAGE"
     ],
     [
@@ -4117,7 +4138,7 @@
       238,
       5,
       194,
-      10,
+      8,
       "IMAGE"
     ],
     [
@@ -4125,7 +4146,7 @@
       238,
       6,
       194,
-      11,
+      9,
       "IMAGE"
     ],
     [
@@ -4133,7 +4154,7 @@
       238,
       7,
       194,
-      12,
+      10,
       "IMAGE"
     ],
     [
@@ -4141,16 +4162,8 @@
       238,
       8,
       194,
-      13,
+      11,
       "IMAGE"
-    ],
-    [
-      346,
-      133,
-      1,
-      186,
-      3,
-      "INT"
     ],
     [
       533,
@@ -4269,7 +4282,7 @@
   ],
   "config": {},
   "extra": {
-    "frontendVersion": "1.58.5",
+    "frontendVersion": "1.62.3",
     "VHS_latentpreview": true,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,
@@ -4277,8 +4290,8 @@
     "ds": {
       "scale": 0.7870084622960518,
       "offset": [
-        3001.7147860104624,
-        -5659.82860758106
+        3209.082252804591,
+        -6009.507201130298
       ]
     }
   },
