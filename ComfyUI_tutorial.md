@@ -58,7 +58,7 @@ If you have not deployed a pod yet, follow [Starting a Pod](Runpod_pod_deploymen
 
 1. Open **ComfyUI** from the RunPod **Connect** panel.
 2. Complete the login page if prompted.
-3. Open the workflow browser from the left menu.
+3. Open the workflow browser
 4. Select one of the workflows included with your template.
 5. Review its prompt, media inputs, output size and duration settings.
 6. Select **Run**.
@@ -70,10 +70,7 @@ The exact workflows depend on whether you deployed the Image, MiniMax, WAN or LT
 <summary><strong>View example workflow selections</strong></summary>
 
 <p><strong>LTX workflow</strong></p>
-<img loading="lazy" src="../assets/manual/workflow_LTX.jpg" alt="Selecting an included LTX workflow in ComfyUI" style="width: 100%; max-width: 800px; height: auto;">
-
-<p><strong>MiniMax workflow</strong></p>
-<img loading="lazy" src="../assets/workflows/workflow-example-MiniMax.jpg" alt="Included MiniMax workflow in ComfyUI" style="width: 100%; max-width: 800px; height: auto;">
+<img loading="lazy" src="../assets/manual/workflows_open.jpg" alt="Selecting an included  workflows in ComfyUI" style="width: 100%; max-width: 800px; height: auto;">
 
 </details>
 

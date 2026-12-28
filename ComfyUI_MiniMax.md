@@ -82,11 +82,12 @@ Choose Qwen-VL for local prompt generation and enhancement. The integrated varia
 </div>
 
 <a id="prefixstream-continuation"></a>
-**PrefixStream continuation + QWEN VL prompt enhancer**
+**PrefixStream continuation + Hyperflow 8 steps**
 
 - Low resolution example.
-- No lora used.
 - Seven 15 seconds clips with overlap.
+- Qwen4 prompt enhancer
+- VFX RTX modules for 48 fps
 
 <div style="text-align: center;">
   <video controls preload="metadata" style="width: 100%; max-width: 720px; height: auto;">
@@ -124,6 +125,22 @@ Choose Qwen-VL for local prompt generation and enhancement. The integrated varia
     <source src="../assets/video/Video_girl_walking_on_beach.mp4" type="video/mp4">
   </video>
 </div>
+
+
+<a id="i2v-continuation"></a>
+**image-to-video + Prefixstream Hyperflow 8 steps**
+
+- Low resolution example.
+- Four 15 seconds clips with overlap.
+- Qwen4 prompt enhancer.
+- VFX RTX modules for 48 fps
+
+<div style="text-align: center;">
+  <video controls preload="metadata" style="width: 60%; max-width: 720px; height: auto;">
+    <source src="../assets/video/Video_girl_prefixstream.mp4" type="video/mp4">
+  </video>
+</div>
+
 
 <a id="example-video-with-director"></a>
 **Text-to-video + QWEN VL prompt enhancer + Pika-H3-Flex 6 steps + VFX RTX modules for 48 fps**
@@ -187,14 +204,14 @@ Use the enhanced Ref2va workflow to generate video and audio from a reference im
 
 <a id="multi-shotmotion-context-workflow-with-3-x-10-seconds-starting-from-a-reference-image"></a>
 
-### Multi-shot reference-to-video
+### Prefixstream continuation reference-to-video
 
-Use the LightX2V multi-shot workflow for connected shots, or choose a LightX2V or PDD Acc context-pin variant. The example below shows three connected 10-second shots from one reference image; actual duration depends on workflow settings and hardware.
+Use the prefixstream hyperflow workflow for connected shots.
 
 <details>
-<summary><strong>View the multi-shot workflow</strong></summary>
+<summary><strong>View the prefixstream workflow example</strong></summary>
 
-<img loading="lazy" src="../assets/workflows/workflow-example-MiniMax-multi-shot.jpg" alt="MiniMax H3 multi-shot reference-to-video workflow" style="width: 100%; height: auto;">
+<img loading="lazy" src="../assets/workflows/workflow-example-MiniMax-prefixstream.jpg" alt="MiniMax H3 multi-shot reference-to-video workflow" style="width: 100%; height: auto;">
 
 </details>
 
@@ -267,7 +284,7 @@ Choose a prompt workflow based on the model and interface you want to use.
 
 | Tool | Best suited for |
 | --- | --- |
-| Qwen3.8-27B-Uncensored with `llama.cpp` | Local prompt generation and enhancement |
+| Qwen4-35B-A3B-heretic-uncensored-Q4_K_M with `llama.cpp` | Local prompt generation and enhancement |
 | Fantastic prompt builder and media manager | Building prompts while organizing reference media |
 
 <a id="prompt-generator-using-uncensored-heretic-minimax-h2-qwen-vl-with-generation-tail"></a>
@@ -280,9 +297,9 @@ Choose a prompt workflow based on the model and interface you want to use.
 
 </details>
 
-<a id="prompt-generator-using-qwen38-27b-uncensored-with-llama-cpp"></a>
+<a id="prompt-generator-using-Qwen4-35B-A3B-heretic-uncensored-Q4_K_M-with-llama-cpp"></a>
 <details>
-<summary><strong>View the Qwen3.8-27B prompt enhancer</strong></summary>
+<summary><strong>View the Qwen4-35B-A3B-heretic-uncensored-Q4_K_M prompt enhancer</strong></summary>
 
 <img loading="lazy" src="../assets/workflows/workflow-example-MiniMax-prompt-enhancer.jpg" alt="Qwen3.8-27B prompt enhancer workflow using llama.cpp" style="width: 100%; height: auto;">
 

@@ -36,8 +36,7 @@ The screenshot shows RunPod's **New Pod** deployment.
 1. Choose an available **GPU**, preferably one marked with an asterisk (*).
 2. Set a suitable minimum amount of **system RAM** in the filters or use the default settings.
 3. Choose the **Volume Disk** mounted at `/workspace`.
-4. Enable volume encryption if desired.
-5. Click **Deploy Pod**.
+4. Click **Deploy Pod**.
 
 <details>
 <summary><strong>Pod deployment page</strong></summary>
@@ -66,7 +65,6 @@ For example, 60 GB of system RAM is a reasonable selection for image generation 
 
 - Choose volume disk for the fastest access.
 - Preferably use or increase the volume assigned by the template.
-- Encrypt volume if desired.
 
 <details>
 <summary><strong>View the Volume selection screen</strong></summary>

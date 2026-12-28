@@ -15,7 +15,7 @@
 - [ComfyUI-MiniMaxH3-PrefixStream](https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream).
 - [ComfyUI-H3-CrispVAE](https://github.com/dheeai/ComfyUI-H3-CrispVAE).
 - Removed multi-shot due to compatibility problems with PrefixStream.
-- Added workflows for PrefixStream.
+- Added workflows ref2va and fl2va for PrefixStream video continuation
 - Updated llama-cpp to 1.2.0-dev
 - Changed heretic/uncensored prompt enhancer from Qwen 3.8 to Qwen 4.0
 
