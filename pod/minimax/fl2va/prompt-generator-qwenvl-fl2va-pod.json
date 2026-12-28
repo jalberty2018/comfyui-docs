@@ -18,10 +18,10 @@
       "flags": {},
       "order": 0,
       "mode": 0,
+      "properties": {},
       "inputs": [],
       "outputs": [],
       "title": "Guide: Purpose and use",
-      "properties": {},
       "widgets_values": [
         "# Prompt tools\n\n## Purpose\nUse Qwen-VL to generate a prompt for a separate video-generation workflow.\n\n## Use\n1. Enter your instructions and load optional reference media.\n2. Run the prompt generator and review or edit its text output.\n3. Copy the resulting prompt into the matching video workflow.\n\nWorkflow: prompt-generator-qwenvl-fl2v-pod.json"
       ],
@@ -45,6 +45,9 @@
       "flags": {},
       "order": 6,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
       "inputs": [
         {
           "name": "source",
@@ -60,9 +63,6 @@
         }
       ],
       "title": "Used Mode",
-      "properties": {
-        "Node name for S&R": "PreviewAny"
-      },
       "widgets_values": [],
       "widgets_values_named": {},
       "color": "#323",
@@ -82,6 +82,9 @@
       "flags": {},
       "order": 5,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
       "inputs": [
         {
           "name": "source",
@@ -96,9 +99,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "PreviewAny"
-      },
       "widgets_values": [],
       "widgets_values_named": {},
       "color": "#223",
@@ -113,12 +113,28 @@
       ],
       "size": [
         400,
-        750
+        586
       ],
       "flags": {},
       "order": 4,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "QwenH3PromptLocal"
+      },
       "inputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 25
+        },
+        {
+          "name": "reference_images",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
         {
           "label": "reference_image_0",
           "name": "reference_images.reference_image_0",
@@ -139,25 +155,16 @@
           "link": null
         },
         {
+          "name": "reference_videos",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
           "label": "reference_video_0",
           "name": "reference_videos.reference_video_0",
           "shape": 7,
           "type": "IMAGE",
           "link": null
-        },
-        {
-          "name": "reference_videos.reference_video_1",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": null
-        },
-        {
-          "name": "prompt",
-          "type": "STRING",
-          "widget": {
-            "name": "prompt"
-          },
-          "link": 25
         }
       ],
       "outputs": [
@@ -181,15 +188,12 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "QwenH3PromptLocal"
-      },
       "widgets_values": [
         "Describe the video or production task.",
         "h3-prompt-writing",
         10,
-        "qwen3.8-27b-uncensored-fp8-q4_k_m.gguf",
-        "mmproj-F16.gguf",
+        "Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf",
+        "mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf",
         false,
         "medium",
         273750708733019,
@@ -208,8 +212,8 @@
         "prompt": "Describe the video or production task.",
         "skill": "h3-prompt-writing",
         "duration": 10,
-        "llm_model": "qwen3.8-27b-uncensored-fp8-q4_k_m.gguf",
-        "vision_model": "mmproj-F16.gguf",
+        "llm_model": "Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf",
+        "vision_model": "mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf",
         "think_mode": false,
         "reasoning_effort": "medium",
         "seed": 273750708733019,
@@ -241,6 +245,9 @@
       "flags": {},
       "order": 1,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -251,9 +258,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "PrimitiveStringMultiline"
-      },
       "widgets_values": [
         "fl2va, princess dancing on the screen, cartoon style"
       ],
@@ -277,15 +281,15 @@
       "flags": {},
       "order": 2,
       "mode": 0,
+      "properties": {},
       "inputs": [],
       "outputs": [],
       "title": "RunPod templates and manual provisioning",
-      "properties": {},
       "widgets_values": [
-        "# RunPod templates\n\nMiniMax H3 FL2VA and Ref2VA each have two RunPod templates:\n\n- **Standard:** Manual provision prompt enhancer used by this workflow\n- **Plus QWEN prompt enhancer:** provisions the local Qwen3.8 GGUF prompt enhancer used by this workflow and other integrated prompt generator templates.\n\n## FL2VA\n\n- [Deploy MiniMax H3 FL2VA](https://console.runpod.io/deploy?template=v7b5g03csk&ref=se4tkc5o)\n- [Deploy MiniMax H3 FL2VA plus prompt enhancer](https://console.runpod.io/hub/template/a1nkufhzxq?ref=se4tkc5o)\n\n## Ref2VA\n\n- [Deploy MiniMax H3 Ref2VA](https://console.runpod.io/deploy?template=6qtfx7lxgc&ref=se4tkc5o)\n- [Deploy MiniMax H3 Ref2VA plus prompt enhancer](https://console.runpod.io/hub/template/pcsqepl6kt?ref=se4tkc5o)\n\n# Manual Qwen3.8 prompt-enhancer download\n\nThe **plus prompt enhancer** template provisions these files automatically. For manual installation:\n\n```bash\nmkdir -p /workspace/ComfyUI/models/LLM/Qwen3.8\n\nhf download theresa00l/Qwen3.8-27B-Uncensored-FP8-Q4_K_M-GGUF \\\n  qwen3.8-27b-uncensored-fp8-q4_k_m.gguf \\\n  --local-dir /workspace/ComfyUI/models/LLM/Qwen3.8\n\nhf download unsloth/Qwen3.8-27B-GGUF \\\n  mmproj-F16.gguf \\\n  --local-dir /workspace/ComfyUI/models/LLM/Qwen3.8\n```\n\nRefresh (press r) after downloading.\n"
+        "# RunPod templates\n\nMiniMax H3 FL2VA and Ref2VA each have two RunPod templates:\n\n- **Standard:** Manual provision prompt enhancer used by this workflow\n- **Plus QWEN prompt enhancer:** provisions the local Qwen4 GGUF prompt enhancer used by this workflow.\n\n## FL2VA\n\n- [Deploy MiniMax H3 FL2VA](https://console.runpod.io/deploy?template=v7b5g03csk&ref=se4tkc5o)\n- [Deploy MiniMax H3 FL2VA plus prompt enhancer](https://console.runpod.io/hub/template/a1nkufhzxq?ref=se4tkc5o)\n\n## Ref2VA\n\n- [Deploy MiniMax H3 Ref2VA](https://console.runpod.io/deploy?template=6qtfx7lxgc&ref=se4tkc5o)\n- [Deploy MiniMax H3 Ref2VA plus prompt enhancer](https://console.runpod.io/hub/template/pcsqepl6kt?ref=se4tkc5o)\n\n# Manual Qwen4 prompt-enhancer download\n\nThe **plus prompt enhancer** template provisions these files automatically. For manual installation:\n\n```bash\nhf download aimeri/Qwen4-35B-A3B-heretic-uncensored-GGUF \\\n  Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf \\\n  mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf \\\n  --local-dir /workspace/ComfyUI/models/LLM/Qwen4\n```\n\nRefresh (press r) after downloading.\n\n"
       ],
       "widgets_values_named": {
-        "text": "# RunPod templates\n\nMiniMax H3 FL2VA and Ref2VA each have two RunPod templates:\n\n- **Standard:** Manual provision prompt enhancer used by this workflow\n- **Plus QWEN prompt enhancer:** provisions the local Qwen3.8 GGUF prompt enhancer used by this workflow and other integrated prompt generator templates.\n\n## FL2VA\n\n- [Deploy MiniMax H3 FL2VA](https://console.runpod.io/deploy?template=v7b5g03csk&ref=se4tkc5o)\n- [Deploy MiniMax H3 FL2VA plus prompt enhancer](https://console.runpod.io/hub/template/a1nkufhzxq?ref=se4tkc5o)\n\n## Ref2VA\n\n- [Deploy MiniMax H3 Ref2VA](https://console.runpod.io/deploy?template=6qtfx7lxgc&ref=se4tkc5o)\n- [Deploy MiniMax H3 Ref2VA plus prompt enhancer](https://console.runpod.io/hub/template/pcsqepl6kt?ref=se4tkc5o)\n\n# Manual Qwen3.8 prompt-enhancer download\n\nThe **plus prompt enhancer** template provisions these files automatically. For manual installation:\n\n```bash\nmkdir -p /workspace/ComfyUI/models/LLM/Qwen3.8\n\nhf download theresa00l/Qwen3.8-27B-Uncensored-FP8-Q4_K_M-GGUF \\\n  qwen3.8-27b-uncensored-fp8-q4_k_m.gguf \\\n  --local-dir /workspace/ComfyUI/models/LLM/Qwen3.8\n\nhf download unsloth/Qwen3.8-27B-GGUF \\\n  mmproj-F16.gguf \\\n  --local-dir /workspace/ComfyUI/models/LLM/Qwen3.8\n```\n\nRefresh (press r) after downloading.\n"
+        "text": "# RunPod templates\n\nMiniMax H3 FL2VA and Ref2VA each have two RunPod templates:\n\n- **Standard:** Manual provision prompt enhancer used by this workflow\n- **Plus QWEN prompt enhancer:** provisions the local Qwen4 GGUF prompt enhancer used by this workflow.\n\n## FL2VA\n\n- [Deploy MiniMax H3 FL2VA](https://console.runpod.io/deploy?template=v7b5g03csk&ref=se4tkc5o)\n- [Deploy MiniMax H3 FL2VA plus prompt enhancer](https://console.runpod.io/hub/template/a1nkufhzxq?ref=se4tkc5o)\n\n## Ref2VA\n\n- [Deploy MiniMax H3 Ref2VA](https://console.runpod.io/deploy?template=6qtfx7lxgc&ref=se4tkc5o)\n- [Deploy MiniMax H3 Ref2VA plus prompt enhancer](https://console.runpod.io/hub/template/pcsqepl6kt?ref=se4tkc5o)\n\n# Manual Qwen4 prompt-enhancer download\n\nThe **plus prompt enhancer** template provisions these files automatically. For manual installation:\n\n```bash\nhf download aimeri/Qwen4-35B-A3B-heretic-uncensored-GGUF \\\n  Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf \\\n  mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf \\\n  --local-dir /workspace/ComfyUI/models/LLM/Qwen4\n```\n\nRefresh (press r) after downloading.\n\n"
       },
       "color": "#432",
       "bgcolor": "#653"
@@ -304,6 +308,9 @@
       "flags": {},
       "order": 3,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "LSImageUploadFirstLastReferencePack"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -347,9 +354,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "Node name for S&R": "LSImageUploadFirstLastReferencePack"
-      },
       "widgets_values": [
         "{\"references\":[]}",
         1.05,
@@ -392,11 +396,19 @@
       "STRING"
     ],
     [
+      25,
+      7,
+      0,
+      11,
+      0,
+      "STRING"
+    ],
+    [
       33,
       20,
       0,
       11,
-      0,
+      2,
       "IMAGE"
     ],
     [
@@ -404,16 +416,8 @@
       20,
       1,
       11,
-      1,
+      3,
       "IMAGE"
-    ],
-    [
-      25,
-      7,
-      0,
-      11,
-      5,
-      "STRING"
     ]
   ],
   "groups": [],
@@ -422,11 +426,11 @@
     "ds": {
       "scale": 0.7640509675507124,
       "offset": [
-        882.4348424636682,
-        347.3229955454473
+        1267.7494836554836,
+        446.7928395025961
       ]
     },
-    "frontendVersion": "1.58.5",
+    "frontendVersion": "1.62.3",
     "VHS_latentpreview": true,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,

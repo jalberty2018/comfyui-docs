@@ -1408,7 +1408,7 @@
       ],
       "size": [
         609.3638590900205,
-        723.246881510484
+        586
       ],
       "flags": {},
       "order": 28,
@@ -1491,8 +1491,8 @@
         "Describe the video or production task.",
         "h3-prompt-writing",
         10,
-        "qwen3.8-27b-uncensored-fp8-q4_k_m.gguf",
-        "mmproj-F16.gguf",
+        "Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf",
+        "mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf",
         false,
         "medium",
         896316863155539,
@@ -1511,8 +1511,8 @@
         "prompt": "Describe the video or production task.",
         "skill": "h3-prompt-writing",
         "duration": 10,
-        "llm_model": "qwen3.8-27b-uncensored-fp8-q4_k_m.gguf",
-        "vision_model": "mmproj-F16.gguf",
+        "llm_model": "Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf",
+        "vision_model": "mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf",
         "think_mode": false,
         "reasoning_effort": "medium",
         "seed": 896316863155539,
@@ -1883,8 +1883,11 @@
         154
       ],
       "flags": {},
-      "order": 38,
+      "order": 40,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "RTXVideoSuperResolution"
+      },
       "inputs": [
         {
           "name": "images",
@@ -1909,9 +1912,6 @@
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "RTXVideoSuperResolution"
-      },
       "widgets_values": [
         "scale by multiplier",
         2,
@@ -1941,8 +1941,11 @@
         178
       ],
       "flags": {},
-      "order": 39,
+      "order": 41,
       "mode": 0,
+      "properties": {
+        "Node name for S&R": "RTXVideoFrameGeneration"
+      },
       "inputs": [
         {
           "name": "images",
@@ -1963,13 +1966,10 @@
           "name": "interpolated_images",
           "type": "IMAGE",
           "links": [
-            420
+            445
           ]
         }
       ],
-      "properties": {
-        "Node name for S&R": "RTXVideoFrameGeneration"
-      },
       "widgets_values": [
         "frame rate multiplier",
         2,
@@ -2067,6 +2067,7 @@
       "inputs": [],
       "outputs": [
         {
+          "label": "First image",
           "name": "First image",
           "type": "IMAGE",
           "links": [
@@ -2076,6 +2077,7 @@
           ]
         },
         {
+          "label": "Last image",
           "name": "Last image",
           "type": "IMAGE",
           "links": [
@@ -2084,21 +2086,25 @@
           ]
         },
         {
+          "label": "first_width",
           "name": "first_width",
           "type": "INT",
           "links": null
         },
         {
+          "label": "first_height",
           "name": "first_height",
           "type": "INT",
           "links": null
         },
         {
+          "label": "last_width",
           "name": "last_width",
           "type": "INT",
           "links": null
         },
         {
+          "label": "last_height",
           "name": "last_height",
           "type": "INT",
           "links": null
@@ -2405,38 +2411,6 @@
       "VAE"
     ],
     [
-      418,
-      248,
-      0,
-      256,
-      0,
-      "IMAGE"
-    ],
-    [
-      417,
-      251,
-      0,
-      256,
-      1,
-      "FLOAT"
-    ],
-    [
-      419,
-      256,
-      0,
-      257,
-      0,
-      "IMAGE"
-    ],
-    [
-      416,
-      250,
-      0,
-      257,
-      1,
-      "INT"
-    ],
-    [
       432,
       135,
       0,
@@ -2459,46 +2433,6 @@
       127,
       1,
       "CONDITIONING"
-    ],
-    [
-      361,
-      218,
-      0,
-      219,
-      0,
-      "MODEL"
-    ],
-    [
-      248,
-      134,
-      0,
-      133,
-      1,
-      "FLOAT"
-    ],
-    [
-      406,
-      250,
-      0,
-      252,
-      1,
-      "INT"
-    ],
-    [
-      333,
-      153,
-      0,
-      183,
-      3,
-      "VAE"
-    ],
-    [
-      321,
-      133,
-      1,
-      183,
-      1,
-      "INT"
     ],
     [
       373,
@@ -2533,22 +2467,6 @@
       "INT"
     ],
     [
-      374,
-      228,
-      0,
-      226,
-      0,
-      "STRING"
-    ],
-    [
-      377,
-      134,
-      0,
-      226,
-      1,
-      "FLOAT"
-    ],
-    [
       440,
       261,
       0,
@@ -2565,6 +2483,126 @@
       "IMAGE"
     ],
     [
+      445,
+      257,
+      0,
+      262,
+      0,
+      "IMAGE"
+    ],
+    [
+      447,
+      252,
+      0,
+      262,
+      1,
+      "FLOAT"
+    ],
+    [
+      361,
+      218,
+      0,
+      219,
+      0,
+      "MODEL"
+    ],
+    [
+      248,
+      134,
+      0,
+      133,
+      1,
+      "FLOAT"
+    ],
+    [
+      406,
+      250,
+      0,
+      252,
+      1,
+      "INT"
+    ],
+    [
+      418,
+      248,
+      0,
+      256,
+      0,
+      "IMAGE"
+    ],
+    [
+      417,
+      251,
+      0,
+      256,
+      1,
+      "FLOAT"
+    ],
+    [
+      419,
+      256,
+      0,
+      257,
+      0,
+      "IMAGE"
+    ],
+    [
+      416,
+      250,
+      0,
+      257,
+      1,
+      "INT"
+    ],
+    [
+      321,
+      133,
+      1,
+      183,
+      1,
+      "INT"
+    ],
+    [
+      333,
+      153,
+      0,
+      183,
+      3,
+      "VAE"
+    ],
+    [
+      444,
+      261,
+      0,
+      260,
+      0,
+      "IMAGE"
+    ],
+    [
+      446,
+      249,
+      0,
+      262,
+      2,
+      "AUDIO"
+    ],
+    [
+      374,
+      228,
+      0,
+      226,
+      0,
+      "STRING"
+    ],
+    [
+      377,
+      134,
+      0,
+      226,
+      1,
+      "FLOAT"
+    ],
+    [
       442,
       261,
       0,
@@ -2579,38 +2617,6 @@
       226,
       4,
       "IMAGE"
-    ],
-    [
-      444,
-      261,
-      0,
-      260,
-      0,
-      "IMAGE"
-    ],
-    [
-      445,
-      257,
-      0,
-      262,
-      0,
-      "IMAGE"
-    ],
-    [
-      446,
-      249,
-      0,
-      262,
-      2,
-      "AUDIO"
-    ],
-    [
-      447,
-      252,
-      0,
-      262,
-      1,
-      "FLOAT"
     ]
   ],
   "groups": [
@@ -2704,11 +2710,11 @@
     "ds": {
       "scale": 0.5382200285493365,
       "offset": [
-        3464.1075425040717,
-        -3644.3227618418737
+        3311.010258785078,
+        -4931.5285043823815
       ]
     },
-    "frontendVersion": "1.61.13",
+    "frontendVersion": "1.62.3",
     "VHS_latentpreview": true,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,
