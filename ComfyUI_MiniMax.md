@@ -47,7 +47,7 @@ Choose Qwen-VL for local prompt generation and enhancement. The integrated varia
 
 - The clips below demonstrate output from the standard and advanced workflows available on the pod.
 - Video and audio are generated directly by the model no additional lora's were used.
-- Person reference images were generated using [Krea-2, Qwen Image 2.1 and Minimax-H3-Image] (ComfyUI_image.md).
+- Person reference images were generated using [Krea-2 or Qwen Image 2.1 or Minimax-H3-Image](ComfyUI_image.md).
 - Animation reference characters (Elsa, Anna, Ken, Barbie) used for workflow demonstration purpose only.
 
 <a id="ref2va_1"></a>
@@ -126,7 +126,6 @@ Choose Qwen-VL for local prompt generation and enhancement. The integrated varia
   </video>
 </div>
 
-
 <a id="i2v-continuation"></a>
 **image-to-video + Prefixstream Hyperflow 8 steps**
 
@@ -136,7 +135,7 @@ Choose Qwen-VL for local prompt generation and enhancement. The integrated varia
 - VFX RTX modules for 48 fps
 
 <div style="text-align: center;">
-  <video controls preload="metadata" style="width: 60%; max-width: 720px; height: auto;">
+  <video controls preload="metadata" style="width: 50%; max-width: 720px; height: auto;">
     <source src="../assets/video/Video_girl_prefixstream.mp4" type="video/mp4">
   </video>
 </div>
@@ -150,6 +149,7 @@ Choose Qwen-VL for local prompt generation and enhancement. The integrated varia
     <source src="../assets/video/VIdeo_winter.mp4" type="video/mp4">
   </video>
 </div>
+
 
 <a id="example-video-winter"></a>
 ### Director example

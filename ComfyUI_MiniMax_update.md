@@ -4,12 +4,12 @@
 
 - A new dated section is added whenever a new stable ComfyUI release is included.
 - The date is updated whenever custom nodes, provisioning, or runtime behavior change.
-- This pod is stable, but many of its custom nodes are changing with every version.
-- Some custom nodes have been adapted specifically for this pod or pinned to increase the stability.
+- This pod and ComfyUI are stable, but many of its custom nodes are changing with every version.
+- Some custom nodes have been adapted or created specifically for this pod and pinned to increase the stability.
 - Tested on L40S, RTX 6000 Ada, RTX PRO 6000, PRO 6000 MiG 48Gb, RTX 5090, (RTX 4090).
-- Minimax-H3-Image and P-H3-Image are found in de "image inference".
+- Minimax-H3-Image and P-H3-Image are found in "Image inference tab".
 
-## 27122026
+## 28122026
 
 - Updated ComfyUI to version 0.50.0.
 - [ComfyUI-MiniMaxH3-PrefixStream](https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream).
