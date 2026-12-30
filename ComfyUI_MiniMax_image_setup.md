@@ -15,7 +15,7 @@
 | onnxruntime-gpu | `1.22.*`     |
 | ComfyUI | `0.50.0` |
 | Native llama.cpp | `v1.2.0` |
-| CodeServer | `latest`          |
+| CodeServer | `latest available when builded`          |
 
 ## Wheels
 

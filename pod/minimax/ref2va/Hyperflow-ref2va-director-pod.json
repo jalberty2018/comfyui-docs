@@ -1,8 +1,8 @@
 {
   "id": "e3f2b845-8f2c-4b5a-9caf-eac1029d3e7e",
   "revision": 0,
-  "last_node_id": 248,
-  "last_link_id": 472,
+  "last_node_id": 249,
+  "last_link_id": 479,
   "nodes": [
     {
       "id": 222,
@@ -198,7 +198,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 14,
+      "order": 12,
       "mode": 0,
       "properties": {
         "Node name for S&R": "SetNode",
@@ -243,7 +243,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 15,
+      "order": 13,
       "mode": 0,
       "properties": {
         "Node name for S&R": "SetNode",
@@ -288,7 +288,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 16,
+      "order": 14,
       "mode": 0,
       "properties": {
         "Node name for S&R": "SetNode",
@@ -331,7 +331,7 @@
         58
       ],
       "flags": {},
-      "order": 13,
+      "order": 11,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ModelAttentionBackend",
@@ -380,7 +380,7 @@
         250
       ],
       "flags": {},
-      "order": 18,
+      "order": 16,
       "mode": 0,
       "properties": {
         "Node name for S&R": "BlockSparseAttention",
@@ -445,7 +445,7 @@
         82
       ],
       "flags": {},
-      "order": 19,
+      "order": 17,
       "mode": 0,
       "properties": {
         "Node name for S&R": "MiniMaxChunkFeedForward",
@@ -485,206 +485,6 @@
       "bgcolor": "#3f5159"
     },
     {
-      "id": 218,
-      "type": "CreateVideoExternalFFmpegNVENC",
-      "pos": [
-        390.947308825181,
-        4011.200167701289
-      ],
-      "size": [
-        374.103125,
-        362
-      ],
-      "flags": {},
-      "order": 27,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "CreateVideoExternalFFmpegNVENC"
-      },
-      "inputs": [
-        {
-          "name": "images",
-          "type": "IMAGE",
-          "link": 469
-        },
-        {
-          "name": "fps",
-          "type": "FLOAT",
-          "widget": {
-            "name": "fps"
-          },
-          "link": 407
-        },
-        {
-          "name": "audio",
-          "shape": 7,
-          "type": "AUDIO",
-          "link": 451
-        }
-      ],
-      "outputs": [
-        {
-          "name": "video",
-          "type": "VIDEO",
-          "links": [
-            472
-          ]
-        },
-        {
-          "name": "report",
-          "type": "STRING",
-          "links": null
-        },
-        {
-          "name": "preview_video",
-          "type": "VIDEO",
-          "links": null
-        }
-      ],
-      "widgets_values": [
-        30,
-        "auto",
-        20,
-        "p4",
-        "",
-        "auto",
-        "sRGB",
-        false,
-        50,
-        false,
-        "",
-        ""
-      ],
-      "widgets_values_named": {
-        "fps": 30,
-        "encoder": "auto",
-        "quality": 20,
-        "nvenc_preset": "p4",
-        "ffmpeg_path": "",
-        "bit_depth": "auto",
-        "color_space": "sRGB",
-        "preview": false,
-        "preview_percent": 50,
-        "disable_metadata": false,
-        "mastering_display": "",
-        "content_light": ""
-      },
-      "color": "#432",
-      "bgcolor": "#653"
-    },
-    {
-      "id": 216,
-      "type": "SimpleCalculatorKJ",
-      "pos": [
-        -28.58611114206919,
-        4851.672151114033
-      ],
-      "size": [
-        400,
-        200
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 25,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "SimpleCalculatorKJ"
-      },
-      "inputs": [
-        {
-          "name": "variables",
-          "type": "COMFY_AUTOGROW_V3",
-          "link": null
-        },
-        {
-          "name": "variables.a",
-          "shape": 7,
-          "type": "INT,FLOAT,BOOLEAN",
-          "link": 405
-        },
-        {
-          "name": "variables.b",
-          "shape": 7,
-          "type": "INT,FLOAT,BOOLEAN",
-          "link": 452
-        },
-        {
-          "name": "variables.c",
-          "shape": 7,
-          "type": "INT,FLOAT,BOOLEAN",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "name": "FLOAT",
-          "type": "FLOAT",
-          "links": [
-            407
-          ]
-        },
-        {
-          "name": "INT",
-          "type": "INT",
-          "links": null
-        },
-        {
-          "name": "BOOLEAN",
-          "type": "BOOLEAN",
-          "links": null
-        }
-      ],
-      "widgets_values": [
-        "a * b"
-      ],
-      "widgets_values_named": {
-        "expression": "a * b"
-      }
-    },
-    {
-      "id": 217,
-      "type": "PrimitiveInt",
-      "pos": [
-        -35.46053317442024,
-        4715.058826520272
-      ],
-      "size": [
-        270,
-        82
-      ],
-      "flags": {
-        "collapsed": false
-      },
-      "order": 4,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "PrimitiveInt"
-      },
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "INT",
-          "type": "INT",
-          "links": [
-            405,
-            470
-          ]
-        }
-      ],
-      "title": "Frame multiplyer",
-      "widgets_values": [
-        2,
-        "fixed"
-      ],
-      "widgets_values_named": {
-        "value": 2,
-        "control_after_generate": "fixed"
-      },
-      "color": "#323",
-      "bgcolor": "#535"
-    },
-    {
       "id": 133,
       "type": "ComfyMathExpression",
       "pos": [
@@ -698,7 +498,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 17,
+      "order": 15,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ComfyMathExpression"
@@ -761,7 +561,7 @@
         70
       ],
       "flags": {},
-      "order": 5,
+      "order": 4,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PrimitiveFloat"
@@ -798,7 +598,7 @@
         867.8007269671607
       ],
       "flags": {},
-      "order": 21,
+      "order": 19,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ModelPreviewOverrideKJ",
@@ -869,11 +669,11 @@
         4128.388143966941
       ],
       "size": [
-        993.5821650615408,
+        1004,
         2106.9385974523784
       ],
       "flags": {},
-      "order": 22,
+      "order": 20,
       "mode": 0,
       "properties": {
         "Node name for S&R": "MiniMaxH3Director"
@@ -954,7 +754,7 @@
           "shape": 6,
           "type": "IMAGE",
           "links": [
-            468
+            478
           ]
         },
         {
@@ -962,14 +762,14 @@
           "shape": 6,
           "type": "AUDIO",
           "links": [
-            451
+            477
           ]
         },
         {
           "name": "fps",
           "type": "FLOAT",
           "links": [
-            452
+            476
           ]
         },
         {
@@ -1013,7 +813,7 @@
         1120,
         1120,
         491,
-        "{\"version\":5,\"editMode\":\"segment\",\"totalFrames\":491,\"frameRate\":24,\"video\":{\"fileName\":\"\",\"videoFile\":\"\",\"subfolder\":\"\",\"type\":\"input\",\"frames\":[],\"frameMap\":[],\"sourceFrameCount\":124,\"deletedSourceRanges\":[]},\"videoClips\":[],\"global\":{\"taskType\":\"r2v — 参考主体生视频(Reference to Video)\",\"prompt\":\"\\n\",\"refs\":[{\"index\":0,\"imageFile\":\"girl_front.png\",\"imageB64\":\"\"}],\"refAudios\":[],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"continuousReference\":false,\"commonEnabled\":true,\"commonCollapsed\":true,\"refVideos\":[],\"genImage\":{\"imageFile\":\"\"}},\"output\":{\"mode\":\"fixed\",\"aspectRatio\":\"2:3 (竖版照片)\",\"megapixels\":0.8,\"multiple\":32,\"longEdge\":1120,\"width\":736,\"height\":1120,\"maxExportFrames\":0,\"exportMode\":\"all\",\"audioMode\":\"generate\",\"exportSourceImages\":false,\"exportPreFaceRefine\":false,\"refImageSize\":\"match\",\"continuityEnabled\":true,\"continuityOverlapFrames\":22,\"continuityMode\":\"guide\",\"continuityRedraw\":0.1,\"continuityKeepTail\":true,\"remakeEnabled\":false,\"remakeMode\":\"edit\"},\"runSelectEnabled\":false,\"runSelection\":[],\"liveTaePreview\":false,\"batchDetailMode\":\"solo\",\"segments\":[{\"id\":\"murb4p2vcwocf\",\"start\":0,\"length\":243,\"frameCount\":243,\"durationSec\":10,\"prompt\":\"Girl in picture 1 dancing on slow music\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"startImage\":null,\"endImage\":null,\"continuityFromPrev\":false,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}]},{\"id\":\"mx57h8t0fz6i6\",\"start\":243,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl stops dancing and waves at the camera without speaking , the music fade out.\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"startImage\":null,\"endImage\":null,\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}]},{\"id\":\"mx59eyxylzmx8\",\"start\":367,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl sits down and laughs at the camera without speaking\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"startImage\":null,\"endImage\":null,\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}]}],\"timelineMode\":\"prompt_batch\",\"width\":736,\"height\":1120,\"refMaxSize\":1120,\"batchWorkspaces\":{\"t2v\":{\"selectedIndex\":0,\"editMode\":\"segment\",\"runSelectEnabled\":false,\"runSelection\":[],\"segments\":[{\"id\":\"mur62prdp4hnf\",\"start\":0,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[{\"index\":0,\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\",\"pairedAudioFile\":\"\",\"previewImageFile\":\"\",\"previewImageUrl\":\"\",\"linked\":true},{\"index\":1,\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\",\"pairedAudioFile\":\"\",\"previewImageFile\":\"\",\"previewImageUrl\":\"\",\"linked\":true},{\"index\":2,\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\",\"pairedAudioFile\":\"\",\"previewImageFile\":\"\",\"previewImageUrl\":\"\",\"linked\":true}],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"previewFps\":24,\"frameRate\":24,\"externalNodeId\":\"235\",\"imageFile\":\"\",\"refImageSize\":\"match\",\"loras\":[],\"_videoFrameCount\":124}],\"globalCommon\":{\"commonEnabled\":false,\"commonCollapsed\":false,\"prompt\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[]}},\"r2v\":{\"selectedIndex\":1,\"editMode\":\"segment\",\"runSelectEnabled\":false,\"runSelection\":[],\"segments\":[{\"id\":\"murb4p2vcwocf\",\"start\":0,\"length\":243,\"frameCount\":243,\"durationSec\":10,\"prompt\":\"Girl in picture 1 dancing on slow music\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"continuityFromPrev\":false,\"refImageSize\":\"match\",\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"_videoFrameCount\":243,\"previewFps\":24,\"audioOverride\":false,\"previewLive\":false,\"previewStep\":null,\"previewTotalSteps\":null},{\"id\":\"mx57h8t0fz6i6\",\"start\":243,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl stops dancing and waves at the camera without speaking , the music fade out.\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"_videoFrameCount\":124,\"previewFps\":24,\"previewLive\":false,\"previewStep\":null,\"previewTotalSteps\":null,\"audioOverride\":false},{\"id\":\"mx59eyxylzmx8\",\"start\":367,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl sits down and laughs at the camera without speaking\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"_videoFrameCount\":124,\"previewFps\":24,\"previewLive\":false,\"previewStep\":null,\"previewTotalSteps\":null,\"audioOverride\":false}],\"globalCommon\":{\"commonEnabled\":true,\"commonCollapsed\":true,\"prompt\":\"\\n\",\"refs\":[{\"index\":0,\"imageFile\":\"girl_front.png\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"}],\"refAudios\":[],\"refVideos\":[]}}},\"gen\":{\"defaultFrameCount\":124}}",
+        "{\"version\":5,\"editMode\":\"segment\",\"totalFrames\":491,\"frameRate\":24,\"video\":{\"fileName\":\"\",\"videoFile\":\"\",\"subfolder\":\"\",\"type\":\"input\",\"frames\":[],\"frameMap\":[],\"sourceFrameCount\":124,\"deletedSourceRanges\":[]},\"videoClips\":[],\"global\":{\"taskType\":\"r2v — 参考主体生视频(Reference to Video)\",\"prompt\":\"\\n\",\"refs\":[{\"index\":0,\"imageFile\":\"girl_front.png\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"}],\"refAudios\":[],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"continuousReference\":false,\"commonEnabled\":true,\"commonCollapsed\":true,\"refVideos\":[],\"genImage\":{\"imageFile\":\"\"}},\"output\":{\"mode\":\"fixed\",\"aspectRatio\":\"2:3 (竖版照片)\",\"megapixels\":0.8,\"multiple\":32,\"longEdge\":1120,\"width\":736,\"height\":1120,\"maxExportFrames\":0,\"exportMode\":\"all\",\"audioMode\":\"generate\",\"exportSourceImages\":false,\"exportPreFaceRefine\":false,\"refImageSize\":\"match\",\"continuityEnabled\":true,\"continuityOverlapFrames\":22,\"continuityMode\":\"guide\",\"continuityRedraw\":0.1,\"continuityKeepTail\":true,\"remakeEnabled\":false,\"remakeMode\":\"edit\"},\"runSelectEnabled\":false,\"runSelection\":[],\"liveTaePreview\":false,\"batchDetailMode\":\"solo\",\"segments\":[{\"id\":\"murb4p2vcwocf\",\"start\":0,\"length\":243,\"frameCount\":243,\"durationSec\":10,\"prompt\":\"Girl in picture 1 dancing on slow music\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"startImage\":null,\"endImage\":null,\"continuityFromPrev\":false,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}]},{\"id\":\"mx57h8t0fz6i6\",\"start\":243,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl stops dancing and waves at the camera without speaking , the music fade out.\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"startImage\":null,\"endImage\":null,\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}]},{\"id\":\"mx59eyxylzmx8\",\"start\":367,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl sits down and laughs at the camera without speaking\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"startImage\":null,\"endImage\":null,\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}]}],\"timelineMode\":\"prompt_batch\",\"width\":736,\"height\":1120,\"refMaxSize\":1120,\"batchWorkspaces\":{\"t2v\":{\"selectedIndex\":0,\"editMode\":\"segment\",\"runSelectEnabled\":false,\"runSelection\":[],\"segments\":[{\"id\":\"mur62prdp4hnf\",\"start\":0,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[{\"index\":0,\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\",\"pairedAudioFile\":\"\",\"previewImageFile\":\"\",\"previewImageUrl\":\"\",\"linked\":true},{\"index\":1,\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\",\"pairedAudioFile\":\"\",\"previewImageFile\":\"\",\"previewImageUrl\":\"\",\"linked\":true},{\"index\":2,\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\",\"pairedAudioFile\":\"\",\"previewImageFile\":\"\",\"previewImageUrl\":\"\",\"linked\":true}],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"previewFps\":24,\"frameRate\":24,\"externalNodeId\":\"235\",\"imageFile\":\"\",\"refImageSize\":\"match\",\"loras\":[],\"_videoFrameCount\":124}],\"globalCommon\":{\"commonEnabled\":false,\"commonCollapsed\":false,\"prompt\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[]}},\"r2v\":{\"selectedIndex\":0,\"editMode\":\"segment\",\"runSelectEnabled\":false,\"runSelection\":[],\"segments\":[{\"id\":\"murb4p2vcwocf\",\"start\":0,\"length\":243,\"frameCount\":243,\"durationSec\":10,\"prompt\":\"Girl in picture 1 dancing on slow music\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"continuityFromPrev\":false,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"_videoFrameCount\":243,\"previewFps\":24},{\"id\":\"mx57h8t0fz6i6\",\"start\":243,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl stops dancing and waves at the camera without speaking , the music fade out.\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"_videoFrameCount\":124,\"previewFps\":24},{\"id\":\"mx59eyxylzmx8\",\"start\":367,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl sits down and laughs at the camera without speaking\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"_videoFrameCount\":124,\"previewFps\":24}],\"globalCommon\":{\"commonEnabled\":true,\"commonCollapsed\":true,\"prompt\":\"\\n\",\"refs\":[{\"index\":0,\"imageFile\":\"girl_front.png\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"}],\"refAudios\":[],\"refVideos\":[]}}},\"gen\":{\"defaultFrameCount\":124}}",
         "Advanced sampling",
         25,
         "euler",
@@ -1043,7 +843,7 @@
         "height": 1120,
         "ref_max_size": 1120,
         "total_frames": 491,
-        "timeline_data": "{\"version\":5,\"editMode\":\"segment\",\"totalFrames\":491,\"frameRate\":24,\"video\":{\"fileName\":\"\",\"videoFile\":\"\",\"subfolder\":\"\",\"type\":\"input\",\"frames\":[],\"frameMap\":[],\"sourceFrameCount\":124,\"deletedSourceRanges\":[]},\"videoClips\":[],\"global\":{\"taskType\":\"r2v — 参考主体生视频(Reference to Video)\",\"prompt\":\"\\n\",\"refs\":[{\"index\":0,\"imageFile\":\"girl_front.png\",\"imageB64\":\"\"}],\"refAudios\":[],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"continuousReference\":false,\"commonEnabled\":true,\"commonCollapsed\":true,\"refVideos\":[],\"genImage\":{\"imageFile\":\"\"}},\"output\":{\"mode\":\"fixed\",\"aspectRatio\":\"2:3 (竖版照片)\",\"megapixels\":0.8,\"multiple\":32,\"longEdge\":1120,\"width\":736,\"height\":1120,\"maxExportFrames\":0,\"exportMode\":\"all\",\"audioMode\":\"generate\",\"exportSourceImages\":false,\"exportPreFaceRefine\":false,\"refImageSize\":\"match\",\"continuityEnabled\":true,\"continuityOverlapFrames\":22,\"continuityMode\":\"guide\",\"continuityRedraw\":0.1,\"continuityKeepTail\":true,\"remakeEnabled\":false,\"remakeMode\":\"edit\"},\"runSelectEnabled\":false,\"runSelection\":[],\"liveTaePreview\":false,\"batchDetailMode\":\"solo\",\"segments\":[{\"id\":\"murb4p2vcwocf\",\"start\":0,\"length\":243,\"frameCount\":243,\"durationSec\":10,\"prompt\":\"Girl in picture 1 dancing on slow music\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"startImage\":null,\"endImage\":null,\"continuityFromPrev\":false,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}]},{\"id\":\"mx57h8t0fz6i6\",\"start\":243,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl stops dancing and waves at the camera without speaking , the music fade out.\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"startImage\":null,\"endImage\":null,\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}]},{\"id\":\"mx59eyxylzmx8\",\"start\":367,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl sits down and laughs at the camera without speaking\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"startImage\":null,\"endImage\":null,\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}]}],\"timelineMode\":\"prompt_batch\",\"width\":736,\"height\":1120,\"refMaxSize\":1120,\"batchWorkspaces\":{\"t2v\":{\"selectedIndex\":0,\"editMode\":\"segment\",\"runSelectEnabled\":false,\"runSelection\":[],\"segments\":[{\"id\":\"mur62prdp4hnf\",\"start\":0,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[{\"index\":0,\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\",\"pairedAudioFile\":\"\",\"previewImageFile\":\"\",\"previewImageUrl\":\"\",\"linked\":true},{\"index\":1,\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\",\"pairedAudioFile\":\"\",\"previewImageFile\":\"\",\"previewImageUrl\":\"\",\"linked\":true},{\"index\":2,\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\",\"pairedAudioFile\":\"\",\"previewImageFile\":\"\",\"previewImageUrl\":\"\",\"linked\":true}],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"previewFps\":24,\"frameRate\":24,\"externalNodeId\":\"235\",\"imageFile\":\"\",\"refImageSize\":\"match\",\"loras\":[],\"_videoFrameCount\":124}],\"globalCommon\":{\"commonEnabled\":false,\"commonCollapsed\":false,\"prompt\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[]}},\"r2v\":{\"selectedIndex\":1,\"editMode\":\"segment\",\"runSelectEnabled\":false,\"runSelection\":[],\"segments\":[{\"id\":\"murb4p2vcwocf\",\"start\":0,\"length\":243,\"frameCount\":243,\"durationSec\":10,\"prompt\":\"Girl in picture 1 dancing on slow music\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"continuityFromPrev\":false,\"refImageSize\":\"match\",\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"_videoFrameCount\":243,\"previewFps\":24,\"audioOverride\":false,\"previewLive\":false,\"previewStep\":null,\"previewTotalSteps\":null},{\"id\":\"mx57h8t0fz6i6\",\"start\":243,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl stops dancing and waves at the camera without speaking , the music fade out.\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"_videoFrameCount\":124,\"previewFps\":24,\"previewLive\":false,\"previewStep\":null,\"previewTotalSteps\":null,\"audioOverride\":false},{\"id\":\"mx59eyxylzmx8\",\"start\":367,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl sits down and laughs at the camera without speaking\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"_videoFrameCount\":124,\"previewFps\":24,\"previewLive\":false,\"previewStep\":null,\"previewTotalSteps\":null,\"audioOverride\":false}],\"globalCommon\":{\"commonEnabled\":true,\"commonCollapsed\":true,\"prompt\":\"\\n\",\"refs\":[{\"index\":0,\"imageFile\":\"girl_front.png\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"}],\"refAudios\":[],\"refVideos\":[]}}},\"gen\":{\"defaultFrameCount\":124}}",
+        "timeline_data": "{\"version\":5,\"editMode\":\"segment\",\"totalFrames\":491,\"frameRate\":24,\"video\":{\"fileName\":\"\",\"videoFile\":\"\",\"subfolder\":\"\",\"type\":\"input\",\"frames\":[],\"frameMap\":[],\"sourceFrameCount\":124,\"deletedSourceRanges\":[]},\"videoClips\":[],\"global\":{\"taskType\":\"r2v — 参考主体生视频(Reference to Video)\",\"prompt\":\"\\n\",\"refs\":[{\"index\":0,\"imageFile\":\"girl_front.png\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"}],\"refAudios\":[],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"continuousReference\":false,\"commonEnabled\":true,\"commonCollapsed\":true,\"refVideos\":[],\"genImage\":{\"imageFile\":\"\"}},\"output\":{\"mode\":\"fixed\",\"aspectRatio\":\"2:3 (竖版照片)\",\"megapixels\":0.8,\"multiple\":32,\"longEdge\":1120,\"width\":736,\"height\":1120,\"maxExportFrames\":0,\"exportMode\":\"all\",\"audioMode\":\"generate\",\"exportSourceImages\":false,\"exportPreFaceRefine\":false,\"refImageSize\":\"match\",\"continuityEnabled\":true,\"continuityOverlapFrames\":22,\"continuityMode\":\"guide\",\"continuityRedraw\":0.1,\"continuityKeepTail\":true,\"remakeEnabled\":false,\"remakeMode\":\"edit\"},\"runSelectEnabled\":false,\"runSelection\":[],\"liveTaePreview\":false,\"batchDetailMode\":\"solo\",\"segments\":[{\"id\":\"murb4p2vcwocf\",\"start\":0,\"length\":243,\"frameCount\":243,\"durationSec\":10,\"prompt\":\"Girl in picture 1 dancing on slow music\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"startImage\":null,\"endImage\":null,\"continuityFromPrev\":false,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}]},{\"id\":\"mx57h8t0fz6i6\",\"start\":243,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl stops dancing and waves at the camera without speaking , the music fade out.\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"startImage\":null,\"endImage\":null,\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}]},{\"id\":\"mx59eyxylzmx8\",\"start\":367,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl sits down and laughs at the camera without speaking\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"startImage\":null,\"endImage\":null,\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}]}],\"timelineMode\":\"prompt_batch\",\"width\":736,\"height\":1120,\"refMaxSize\":1120,\"batchWorkspaces\":{\"t2v\":{\"selectedIndex\":0,\"editMode\":\"segment\",\"runSelectEnabled\":false,\"runSelection\":[],\"segments\":[{\"id\":\"mur62prdp4hnf\",\"start\":0,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[{\"index\":0,\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\",\"pairedAudioFile\":\"\",\"previewImageFile\":\"\",\"previewImageUrl\":\"\",\"linked\":true},{\"index\":1,\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\",\"pairedAudioFile\":\"\",\"previewImageFile\":\"\",\"previewImageUrl\":\"\",\"linked\":true},{\"index\":2,\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\",\"pairedAudioFile\":\"\",\"previewImageFile\":\"\",\"previewImageUrl\":\"\",\"linked\":true}],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"previewFps\":24,\"frameRate\":24,\"externalNodeId\":\"235\",\"imageFile\":\"\",\"refImageSize\":\"match\",\"loras\":[],\"_videoFrameCount\":124}],\"globalCommon\":{\"commonEnabled\":false,\"commonCollapsed\":false,\"prompt\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[]}},\"r2v\":{\"selectedIndex\":0,\"editMode\":\"segment\",\"runSelectEnabled\":false,\"runSelection\":[],\"segments\":[{\"id\":\"murb4p2vcwocf\",\"start\":0,\"length\":243,\"frameCount\":243,\"durationSec\":10,\"prompt\":\"Girl in picture 1 dancing on slow music\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"continuityFromPrev\":false,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"_videoFrameCount\":243,\"previewFps\":24},{\"id\":\"mx57h8t0fz6i6\",\"start\":243,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl stops dancing and waves at the camera without speaking , the music fade out.\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"_videoFrameCount\":124,\"previewFps\":24},{\"id\":\"mx59eyxylzmx8\",\"start\":367,\"length\":124,\"frameCount\":124,\"durationSec\":5,\"prompt\":\"Girl sits down and laughs at the camera without speaking\",\"negativePrompt\":\"\",\"taskType\":\"\",\"refs\":[],\"refAudios\":[],\"refVideos\":[],\"genImage\":{\"imageFile\":\"\",\"fileName\":\"\"},\"continuityFromPrev\":true,\"refImageSize\":\"match\",\"audioOverride\":false,\"loras\":[{\"name\":\"MMH3-RealismSlider-V1.safetensors\",\"strength\":1.5,\"active\":true}],\"referenceVideo\":{\"videoFile\":\"\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"},\"_videoFrameCount\":124,\"previewFps\":24}],\"globalCommon\":{\"commonEnabled\":true,\"commonCollapsed\":true,\"prompt\":\"\\n\",\"refs\":[{\"index\":0,\"imageFile\":\"girl_front.png\",\"fileName\":\"\",\"type\":\"input\",\"subfolder\":\"\"}],\"refAudios\":[],\"refVideos\":[]}}},\"gen\":{\"defaultFrameCount\":124}}",
         "bd_grp_advanced": "Advanced sampling",
         "steps": 25,
         "sampler": "euler",
@@ -1076,7 +876,7 @@
         222
       ],
       "flags": {},
-      "order": 20,
+      "order": 18,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ApplyHyperFlow"
@@ -1139,7 +939,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 6,
+      "order": 5,
       "mode": 0,
       "properties": {
         "Node name for S&R": "GetNode",
@@ -1179,7 +979,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 7,
+      "order": 6,
       "mode": 0,
       "properties": {
         "Node name for S&R": "GetNode",
@@ -1219,7 +1019,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 8,
+      "order": 7,
       "mode": 0,
       "properties": {
         "Node name for S&R": "GetNode",
@@ -1257,7 +1057,7 @@
         520
       ],
       "flags": {},
-      "order": 9,
+      "order": 8,
       "mode": 0,
       "properties": {},
       "inputs": [],
@@ -1286,7 +1086,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 10,
+      "order": 9,
       "mode": 0,
       "properties": {
         "Node name for S&R": "GetNode",
@@ -1326,7 +1126,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 23,
+      "order": 21,
       "mode": 0,
       "properties": {
         "Node name for S&R": "SetNode",
@@ -1371,7 +1171,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 11,
+      "order": 10,
       "mode": 0,
       "properties": {
         "Node name for S&R": "GetNode",
@@ -1398,173 +1198,18 @@
       "bgcolor": "#335"
     },
     {
-      "id": 243,
-      "type": "RTXVideoFrameGeneration",
-      "pos": [
-        -25.80235703383641,
-        4325.989665140184
-      ],
-      "size": [
-        356,
-        178
-      ],
-      "flags": {},
-      "order": 26,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "RTXVideoFrameGeneration"
-      },
-      "inputs": [
-        {
-          "name": "images",
-          "type": "IMAGE",
-          "link": 467
-        },
-        {
-          "name": "generation_type.multiplier",
-          "type": "INT",
-          "widget": {
-            "name": "generation_type.multiplier"
-          },
-          "link": 470
-        }
-      ],
-      "outputs": [
-        {
-          "name": "interpolated_images",
-          "type": "IMAGE",
-          "links": [
-            469
-          ]
-        }
-      ],
-      "widgets_values": [
-        "frame rate multiplier",
-        2,
-        "MEDIUM",
-        true,
-        false,
-        "8-bit RGB"
-      ],
-      "widgets_values_named": {
-        "generation_type": "frame rate multiplier",
-        "generation_type.multiplier": 2,
-        "mode": "MEDIUM",
-        "automatic_shot_change_detection": true,
-        "shot_change": false,
-        "image_encoding": "8-bit RGB"
-      },
-      "color": "#2a363b",
-      "bgcolor": "#3f5159"
-    },
-    {
-      "id": 244,
-      "type": "RTXVideoSuperResolution",
-      "pos": [
-        6.223646149290187,
-        4085.162405345248
-      ],
-      "size": [
-        285.81015625,
-        154
-      ],
-      "flags": {},
-      "order": 24,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "RTXVideoSuperResolution"
-      },
-      "inputs": [
-        {
-          "name": "images",
-          "type": "IMAGE",
-          "link": 468
-        },
-        {
-          "name": "resize_type.scale",
-          "type": "FLOAT",
-          "widget": {
-            "name": "resize_type.scale"
-          },
-          "link": 471
-        }
-      ],
-      "outputs": [
-        {
-          "name": "upscaled_images",
-          "type": "IMAGE",
-          "links": [
-            467
-          ]
-        }
-      ],
-      "widgets_values": [
-        "scale by multiplier",
-        2,
-        "ULTRA",
-        1,
-        "8-bit RGB"
-      ],
-      "widgets_values_named": {
-        "resize_type": "scale by multiplier",
-        "resize_type.scale": 2,
-        "quality": "ULTRA",
-        "strength": 1,
-        "image_encoding": "8-bit RGB"
-      },
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 247,
-      "type": "PrimitiveFloat",
-      "pos": [
-        -36.821166883847106,
-        4604.602520908236
-      ],
-      "size": [
-        270,
-        58
-      ],
-      "flags": {},
-      "order": 12,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "PrimitiveFloat"
-      },
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "FLOAT",
-          "type": "FLOAT",
-          "links": [
-            471
-          ]
-        }
-      ],
-      "title": "Resolution multiplyer",
-      "widgets_values": [
-        1.2
-      ],
-      "widgets_values_named": {
-        "value": 1.2
-      },
-      "color": "#232",
-      "bgcolor": "#353"
-    },
-    {
       "id": 248,
       "type": "SaveVideoPreviewSwitch",
       "pos": [
-        792.7775804619295,
-        4012.1540024279534
+        510.18838847233127,
+        4018.968514967974
       ],
       "size": [
-        566.8458566930157,
-        867.8576010042207
+        577.010931635997,
+        188.83062195673938
       ],
       "flags": {},
-      "order": 28,
+      "order": 23,
       "mode": 0,
       "properties": {
         "Node name for S&R": "SaveVideoPreviewSwitch"
@@ -1573,7 +1218,7 @@
         {
           "name": "video",
           "type": "VIDEO",
-          "link": 472
+          "link": 479
         }
       ],
       "outputs": [
@@ -1592,15 +1237,107 @@
         "video/ComfyUI",
         "auto",
         "auto",
-        false,
-        false
+        true,
+        true
       ],
       "widgets_values_named": {
         "filename_prefix": "video/ComfyUI",
         "format": "auto",
         "codec": "auto",
-        "hide_preview": false,
-        "auto_download": false
+        "hide_preview": true,
+        "auto_download": true
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 249,
+      "type": "CreateVideoRTXExternalFFmpeg",
+      "pos": [
+        -0.5339737099090271,
+        4018.968514967974
+      ],
+      "size": [
+        460.29337141023086,
+        889.7915450640603
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CreateVideoRTXExternalFFmpeg"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 478
+        },
+        {
+          "name": "fps",
+          "type": "FLOAT",
+          "widget": {
+            "name": "fps"
+          },
+          "link": 476
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 477
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": [
+            479
+          ]
+        },
+        {
+          "name": "report",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "preview_video",
+          "type": "VIDEO",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        30,
+        "h264_nvenc",
+        20,
+        "p4",
+        "",
+        1.333,
+        "ULTRA",
+        1,
+        2,
+        "MEDIUM",
+        true,
+        true,
+        50,
+        false
+      ],
+      "widgets_values_named": {
+        "fps": 30,
+        "encoder": "h264_nvenc",
+        "quality": 20,
+        "nvenc_preset": "p4",
+        "ffmpeg_path": "",
+        "scale": 1.333,
+        "vsr_quality": "ULTRA",
+        "strength": 1,
+        "frame_multiplier": 2,
+        "interpolation_mode": "MEDIUM",
+        "automatic_shot_change_detection": true,
+        "preview": true,
+        "preview_percent": 50,
+        "disable_metadata": false
       },
       "color": "#222",
       "bgcolor": "#000"
@@ -1704,44 +1441,12 @@
       "MODEL"
     ],
     [
-      469,
-      243,
-      0,
-      218,
-      0,
-      "IMAGE"
-    ],
-    [
-      472,
-      218,
-      0,
-      248,
-      0,
-      "VIDEO"
-    ],
-    [
       416,
       229,
       0,
       230,
       0,
       "MODEL"
-    ],
-    [
-      405,
-      217,
-      0,
-      216,
-      1,
-      "INT"
-    ],
-    [
-      452,
-      236,
-      2,
-      216,
-      2,
-      "FLOAT"
     ],
     [
       248,
@@ -1752,52 +1457,12 @@
       "FLOAT"
     ],
     [
-      467,
-      244,
-      0,
-      243,
-      0,
-      "IMAGE"
-    ],
-    [
-      470,
-      217,
-      0,
-      243,
+      346,
+      133,
+      1,
+      186,
       1,
       "INT"
-    ],
-    [
-      468,
-      236,
-      0,
-      244,
-      0,
-      "IMAGE"
-    ],
-    [
-      471,
-      247,
-      0,
-      244,
-      1,
-      "FLOAT"
-    ],
-    [
-      451,
-      236,
-      1,
-      218,
-      2,
-      "AUDIO"
-    ],
-    [
-      407,
-      216,
-      0,
-      218,
-      1,
-      "FLOAT"
     ],
     [
       463,
@@ -1808,20 +1473,44 @@
       "VAE"
     ],
     [
-      346,
-      133,
-      1,
-      186,
-      1,
-      "INT"
-    ],
-    [
       449,
       234,
       1,
       236,
       10,
       "SIGMAS"
+    ],
+    [
+      476,
+      236,
+      2,
+      249,
+      1,
+      "FLOAT"
+    ],
+    [
+      477,
+      236,
+      1,
+      249,
+      2,
+      "AUDIO"
+    ],
+    [
+      478,
+      236,
+      0,
+      249,
+      0,
+      "IMAGE"
+    ],
+    [
+      479,
+      249,
+      0,
+      248,
+      0,
+      "VIDEO"
     ]
   ],
   "groups": [
@@ -1860,32 +1549,20 @@
       ],
       "color": "#3f789e",
       "flags": {}
-    },
-    {
-      "id": 12,
-      "title": "RTX",
-      "bounding": [
-        -61.25816124164373,
-        3981.169085480733,
-        432.7926507335647,
-        900.5232948549046
-      ],
-      "color": "#3f789e",
-      "flags": {}
     }
   ],
   "config": {},
   "extra": {
-    "frontendVersion": "1.61.13",
+    "frontendVersion": "1.62.3",
     "VHS_latentpreview": true,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.5912911061578184,
+      "scale": 0.7870084622960565,
       "offset": [
-        1986.795269737818,
-        -4884.127746109506
+        1118.545568908775,
+        -3620.5342173146505
       ]
     }
   },

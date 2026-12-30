@@ -10,11 +10,13 @@
 - [Easy-Use](https://github.com/yolain/ComfyUI-Easy-Use)
 - [ComfyUI-ImageRefPack](https://github.com/jalberty2018/ComfyUI-ImageRefPack)
 
-### Timeline/AIO
+### Timeline/AIO/Long video/Continuation
 
 - [Director](https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director)
 - [MiniMax H3 Audio T8](https://github.com/T8mars/comfyui-minimax-h3-audio-T8)
 - [ComfyUI-MiniMaxH3-PrefixStream](https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream)
+- [ComfyUI-H3-Motion-Context](https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context)
+- [Viggle-Remake](https://github.com/jalberty2018/ComfyUI-Viggle-Remake)
 
 ### Utilities / Workflow helpers
 
@@ -33,14 +35,13 @@
 ### Video / Upscale / VFI / HDR
 
 - [Video Helper Suite](https://github.com/jalberty2018/ComfyUI-VideoHelperSuite)
-- [Frame Interpolation](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation)
 - [Comfyui_Minimax_h3_latent_Upscaler](https://github.com/jalberty2018/Comfyui_Minimax_h3_latent_Upscaler)
 - [ComfyUI_Nvidia_VFX_Nodes](https://github.com/Comfy-Org/ComfyUI_Nvidia_VFX_Nodes)
 - [ComfyUI-CreateVideo-FFmpeg](https://github.com/jalberty2018/ComfyUI-CreateVideo-FFmpeg)
 
 ### Segmentation
 
-- [RMBG](https://github.com/1038lab/ComfyUI-RMBG)
+- [ComfyUI-RMBG](https://github.com/1038lab/ComfyUI-RMBG)
 
 ### Prompt builders and Ref loaders
 
@@ -64,11 +65,6 @@
 - [Turbo Lora](https://github.com/Larryvrh/ComfyUI-MiniMax-H3-Turbo)
 - [ComfyUI-MiniMax-H3-PDD-Acc](https://github.com/Jalen-Brunson/ComfyUI-MiniMax-H3-PDD-Acc)
 - [ComfyUI-Hyperflow](https://github.com/Saganaki22/ComfyUI-Hyperflow.git)
-
-### Long video / Video remake
-
-- [ComfyUI-H3-Motion-Context](https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context)
-- [Viggle-Remake](https://github.com/jalberty2018/ComfyUI-Viggle-Remake)
 
 ### Character sheet creators
 
