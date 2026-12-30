@@ -82,16 +82,16 @@ Choose Qwen-VL for local prompt generation and enhancement. The integrated varia
 </div>
 
 <a id="prefixstream-continuation"></a>
-**PrefixStream continuation + Hyperflow 8 steps**
+**PrefixStream continuation + 2 passes + Hyperflow 8 steps**
 
 - Low resolution example.
-- Seven 15 seconds clips with overlap.
+- Four 15 seconds clips with overlap.
 - Qwen4 prompt enhancer
-- VFX RTX modules for 48 fps
+- Assets: 3 character sheet images, clothes image, living room image.
 
 <div style="text-align: center;">
-  <video controls preload="metadata" style="width: 100%; max-width: 720px; height: auto;">
-    <source src="../assets/video/Video_2-girls_love.mp4" type="video/mp4">
+  <video controls preload="metadata" style="width: 50%; max-width: 720px; height: auto;">
+    <source src="../assets/video/Video_woman_harts_1.mp4" type="video/mp4">
   </video>
 </div>
 
