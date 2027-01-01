@@ -1699,7 +1699,7 @@
           "name": "IMAGE",
           "type": "IMAGE",
           "links": [
-            418
+            420
           ]
         }
       ],
@@ -1750,184 +1750,27 @@
       "bgcolor": "#3f5159"
     },
     {
-      "id": 250,
-      "type": "PrimitiveInt",
-      "pos": [
-        1036.7656599628592,
-        4765.761328057979
-      ],
-      "size": [
-        270,
-        82
-      ],
-      "flags": {},
-      "order": 17,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "PrimitiveInt"
-      },
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "INT",
-          "type": "INT",
-          "links": [
-            406,
-            416
-          ]
-        }
-      ],
-      "title": "Frame multiplyer",
-      "widgets_values": [
-        2,
-        "fixed"
-      ],
-      "widgets_values_named": {
-        "value": 2,
-        "control_after_generate": "fixed"
-      },
-      "color": "#323",
-      "bgcolor": "#535"
-    },
-    {
-      "id": 251,
-      "type": "PrimitiveFloat",
-      "pos": [
-        1026.7660377922195,
-        4642.727886734239
-      ],
-      "size": [
-        270,
-        58
-      ],
-      "flags": {},
-      "order": 18,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "PrimitiveFloat"
-      },
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "FLOAT",
-          "type": "FLOAT",
-          "links": [
-            417
-          ]
-        }
-      ],
-      "title": "Resolution multiplyer",
-      "widgets_values": [
-        1.5
-      ],
-      "widgets_values_named": {
-        "value": 1.5
-      },
-      "color": "#2a363b",
-      "bgcolor": "#3f5159"
-    },
-    {
-      "id": 252,
-      "type": "SimpleCalculatorKJ",
-      "pos": [
-        1039.1132711404937,
-        4923.547698377166
-      ],
-      "size": [
-        400,
-        200
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 27,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "SimpleCalculatorKJ"
-      },
-      "inputs": [
-        {
-          "name": "variables",
-          "type": "COMFY_AUTOGROW_V3",
-          "link": null
-        },
-        {
-          "name": "variables.a",
-          "shape": 7,
-          "type": "INT,FLOAT,BOOLEAN",
-          "link": 406
-        },
-        {
-          "name": "variables.b",
-          "shape": 7,
-          "type": "INT,FLOAT,BOOLEAN",
-          "link": null
-        },
-        {
-          "name": "variables.c",
-          "shape": 7,
-          "type": "INT,FLOAT,BOOLEAN",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "name": "FLOAT",
-          "type": "FLOAT",
-          "links": [
-            408
-          ]
-        },
-        {
-          "name": "INT",
-          "type": "INT",
-          "links": []
-        },
-        {
-          "name": "BOOLEAN",
-          "type": "BOOLEAN",
-          "links": []
-        }
-      ],
-      "widgets_values": [
-        "a * 24"
-      ],
-      "widgets_values_named": {
-        "expression": "a * 24"
-      },
-      "color": "#323",
-      "bgcolor": "#535"
-    },
-    {
       "id": 253,
-      "type": "CreateVideoExternalFFmpegNVENC",
+      "type": "CreateVideoRTXExternalFFmpeg",
       "pos": [
         620.0453679744712,
         5072.403501981116
       ],
       "size": [
         374.103125,
-        362
+        408
       ],
       "flags": {},
       "order": 42,
       "mode": 0,
       "properties": {
-        "Node name for S&R": "CreateVideoExternalFFmpegNVENC"
+        "Node name for S&R": "CreateVideoRTXExternalFFmpeg"
       },
       "inputs": [
         {
           "name": "images",
           "type": "IMAGE",
           "link": 420
-        },
-        {
-          "name": "fps",
-          "type": "FLOAT",
-          "widget": {
-            "name": "fps"
-          },
-          "link": 408
         },
         {
           "name": "audio",
@@ -1956,153 +1799,39 @@
         }
       ],
       "widgets_values": [
-        30,
+        24,
         "auto",
         20,
         "p4",
         "",
-        "auto",
-        "sRGB",
-        false,
-        50,
-        false,
-        "",
-        ""
-      ],
-      "widgets_values_named": {
-        "fps": 30,
-        "encoder": "auto",
-        "quality": 20,
-        "nvenc_preset": "p4",
-        "ffmpeg_path": "",
-        "bit_depth": "auto",
-        "color_space": "sRGB",
-        "preview": false,
-        "preview_percent": 50,
-        "disable_metadata": false,
-        "mastering_display": "",
-        "content_light": ""
-      },
-      "color": "#432",
-      "bgcolor": "#653"
-    },
-    {
-      "id": 256,
-      "type": "RTXVideoSuperResolution",
-      "pos": [
-        1066.8166750082194,
-        4129.448260109042
-      ],
-      "size": [
-        285.81015625,
-        154
-      ],
-      "flags": {},
-      "order": 40,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "RTXVideoSuperResolution"
-      },
-      "inputs": [
-        {
-          "name": "images",
-          "type": "IMAGE",
-          "link": 418
-        },
-        {
-          "name": "resize_type.scale",
-          "type": "FLOAT",
-          "widget": {
-            "name": "resize_type.scale"
-          },
-          "link": 417
-        }
-      ],
-      "outputs": [
-        {
-          "name": "upscaled_images",
-          "type": "IMAGE",
-          "links": [
-            419
-          ]
-        }
-      ],
-      "widgets_values": [
-        "scale by multiplier",
-        2,
+        1,
         "ULTRA",
         1,
-        "8-bit RGB"
-      ],
-      "widgets_values_named": {
-        "resize_type": "scale by multiplier",
-        "resize_type.scale": 2,
-        "quality": "ULTRA",
-        "strength": 1,
-        "image_encoding": "8-bit RGB"
-      },
-      "color": "#323",
-      "bgcolor": "#535"
-    },
-    {
-      "id": 257,
-      "type": "RTXVideoFrameGeneration",
-      "pos": [
-        1035.3688557792632,
-        4364.2866089718245
-      ],
-      "size": [
-        356,
-        178
-      ],
-      "flags": {},
-      "order": 41,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "RTXVideoFrameGeneration"
-      },
-      "inputs": [
-        {
-          "name": "images",
-          "type": "IMAGE",
-          "link": 419
-        },
-        {
-          "name": "generation_type.multiplier",
-          "type": "INT",
-          "widget": {
-            "name": "generation_type.multiplier"
-          },
-          "link": 416
-        }
-      ],
-      "outputs": [
-        {
-          "name": "interpolated_images",
-          "type": "IMAGE",
-          "links": [
-            420
-          ]
-        }
-      ],
-      "widgets_values": [
-        "frame rate multiplier",
         2,
         "MEDIUM",
         true,
         false,
-        "8-bit RGB"
+        50,
+        false
       ],
       "widgets_values_named": {
-        "generation_type": "frame rate multiplier",
-        "generation_type.multiplier": 2,
-        "mode": "MEDIUM",
+        "fps": 24,
+        "encoder": "auto",
+        "quality": 20,
+        "nvenc_preset": "p4",
+        "ffmpeg_path": "",
+        "scale": 1,
+        "vsr_quality": "ULTRA",
+        "strength": 1,
+        "frame_multiplier": 2,
+        "interpolation_mode": "MEDIUM",
         "automatic_shot_change_detection": true,
-        "shot_change": false,
-        "image_encoding": "8-bit RGB"
+        "preview": false,
+        "preview_percent": 50,
+        "disable_metadata": false
       },
-      "color": "#323",
-      "bgcolor": "#535"
+      "color": "#432",
+      "bgcolor": "#653"
     },
     {
       "id": 259,
@@ -2427,7 +2156,7 @@
     ],
     [
       420,
-      257,
+      248,
       0,
       253,
       0,
@@ -2514,46 +2243,6 @@
       "FLOAT"
     ],
     [
-      406,
-      250,
-      0,
-      252,
-      1,
-      "INT"
-    ],
-    [
-      418,
-      248,
-      0,
-      256,
-      0,
-      "IMAGE"
-    ],
-    [
-      417,
-      251,
-      0,
-      256,
-      1,
-      "FLOAT"
-    ],
-    [
-      419,
-      256,
-      0,
-      257,
-      0,
-      "IMAGE"
-    ],
-    [
-      416,
-      250,
-      0,
-      257,
-      1,
-      "INT"
-    ],
-    [
       333,
       153,
       0,
@@ -2622,16 +2311,8 @@
       249,
       0,
       253,
-      2,
-      "AUDIO"
-    ],
-    [
-      408,
-      252,
-      0,
-      253,
       1,
-      "FLOAT"
+      "AUDIO"
     ],
     [
       446,
@@ -2743,18 +2424,6 @@
         4651.926661429727,
         351.8786169618161,
         291.73697435701706
-      ],
-      "color": "#3f789e",
-      "flags": {}
-    },
-    {
-      "id": 14,
-      "title": "RTX",
-      "bounding": [
-        1006.1547695847916,
-        4038.774586162034,
-        413.3884568601229,
-        908.8279084356045
       ],
       "color": "#3f789e",
       "flags": {}
